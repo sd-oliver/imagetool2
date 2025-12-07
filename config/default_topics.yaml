@@ -1,0 +1,37 @@
+topics:
+  neutral:
+    display: "Neutral"
+    info: ""
+    images: ""
+  bildung:
+    display: "Bildung"
+    info: "Bildung umfasst den Prozess des Lernens und der Wissensvermittlung, der sowohl formale als auch informelle Bildungswege einschließt. Grundlegende Informationen: Bildung fördert die persönliche und berufliche Entwicklung, verbessert die gesellschaftliche Teilhabe und trägt zur wirtschaftlichen Stabilität bei. Vorteile: Erhöhte Berufschancen und Einkommen; Persönliches Wachstum und kritisches Denken; Förderung von Innovation und gesellschaftlichem Fortschritt; Stärkung der sozialen Kompetenzen und Netzwerke. Emotionale Faktoren: Erfüllung durch lebenslanges Lernen; Sicherheit durch qualifizierte Fähigkeiten; Motivation durch persönliche und berufliche Ziele."
+    images: "Lernende in Klassenzimmern, Bibliotheken oder bei digitalen Lernaktivitäten. Positive Bildungsumgebungen mit modernen Technologien."
+  weiterbildung:
+    display: "Weiterbildung"
+    info: "Weiterbildung bezieht sich auf den fortlaufenden Erwerb von Fähigkeiten und Kenntnissen, um berufliche Kompetenzen zu erweitern und sich an sich verändernde Arbeitsmärkte anzupassen. Grundlegende Informationen: Angebote reichen von beruflichen Kursen und Zertifikaten bis hin zu Online-Schulungen und Seminaren. Vorteile: Verbesserung der Karrierechancen und Aufstiegsmöglichkeiten; Anpassung an neue Technologien und Arbeitsmethoden; Erhöhung der Arbeitszufriedenheit und Motivation; Netzwerkbildung und persönliche Entwicklung. Emotionale Faktoren: Selbstvertrauen durch neue Fähigkeiten; Zufriedenheit durch beruflichen Fortschritt; Engagement für persönliches Wachstum."
+    images: "Erwachsene in Schulungen, Online-Kursen oder bei beruflichen Workshops. Motivierte Lernende in modernen Weiterbildungseinrichtungen."
+  digitale_kommunikation:
+    display: "Digital"
+    info: "Digitale Kommunikation umfasst alle Formen der Informationsübertragung über digitale Medien und Technologien, einschließlich sozialer Medien, E-Mail, Messaging-Apps und Videokonferenzen. Grundlegende Informationen: Ermöglicht schnelle und effiziente Interaktionen, globalen Austausch und die Nutzung vielfältiger Kommunikationsplattformen. Vorteile: Erhöhte Reichweite und Zugänglichkeit; Flexibilität und Zeitersparnis; Verbesserung der Zusammenarbeit und Vernetzung; Förderung von Innovation und Kreativität. Emotionale Faktoren: Verbundenheit durch digitale Netzwerke; Komfort und Bequemlichkeit; Zufriedenheit durch effektive Kommunikation."
+    images: "Menschen, die über verschiedene digitale Geräte kommunizieren, wie Smartphones, Laptops oder Tablets. Szenen von Videokonferenzen und Social-Media-Interaktionen."
+  marketing:
+    display: "Marketing"
+    info: "Marketing umfasst alle Aktivitäten, die darauf abzielen, Produkte oder Dienstleistungen zu bewerben, Kunden zu gewinnen und die Markenbekanntheit zu steigern. Grundlegende Informationen: Inkludiert Marktforschung, Werbung, Verkaufsförderung, Öffentlichkeitsarbeit und digitales Marketing. Vorteile: Steigerung der Verkaufszahlen und Umsätze; Aufbau und Pflege von Kundenbeziehungen; Erhöhung der Markenbekanntheit und -loyalität; Wettbewerbsfähigkeit und Marktpositionierung. Emotionale Faktoren: Begeisterung durch kreative Kampagnen; Vertrauen durch Markenstärkung; Zufriedenheit durch erfolgreiche Kundenansprache."
+    images: "Marketing-Teams bei der Planung und Durchführung von Kampagnen, kreative Brainstorming-Sessions, digitale Werbematerialien und Social-Media-Marketing."
+  genai:
+    display: "GenAI"
+    info: "Generative Künstliche Intelligenz (GenAI) bezieht sich auf KI-Systeme, die neue Inhalte erzeugen können, wie Texte, Bilder, Musik und mehr. Grundlegende Informationen: GenAI nutzt fortschrittliche Algorithmen und große Datenmengen, um kreative und innovative Lösungen zu entwickeln. Vorteile: Automatisierung kreativer Prozesse; Unterstützung bei der Inhaltserstellung und -optimierung; Förderung von Innovation und Effizienz; Personalisierte Nutzererfahrungen und maßgeschneiderte Lösungen. Emotionale Faktoren: Faszination durch technologische Fortschritte; Begeisterung über kreative Möglichkeiten; Sicherheit durch Effizienzsteigerung."
+    images: "Abstrakte Darstellungen von KI und Technologie, Menschen, die mit KI-Tools arbeiten, generierte Kunstwerke und digitale Innovationen."
+  moderne_architektur:
+    display: "Architektur"
+    info: "Moderne Architektur zeichnet sich durch innovative Designs, funktionale Strukturen und ästhetischen Minimalismus aus. Grundlegende Informationen: Fokus auf Nachhaltigkeit, Nutzung neuer Materialien und Technologien sowie Integration in die Umgebung. Vorteile: Energieeffizienz und Umweltfreundlichkeit; ästhetische Attraktivität und zeitlose Designs; funktionale Flexibilität und Anpassungsfähigkeit; Förderung von Lebensqualität und Wohlbefinden. Emotionale Faktoren: Inspiration durch beeindruckende Bauwerke; Zufriedenheit durch ansprechende Wohn- und Arbeitsräume; Stolz auf architektonische Innovationen."
+    images: "Moderne Gebäude mit klaren Linien, großen Glasflächen und innovativen Designs. Städte mit moderner Architektur und harmonischer Integration in die Natur."
+  backwaren:
+    display: "Backwaren"
+    info: "Backwaren umfassen eine Vielzahl von frisch gebackenen Produkten wie Brot, Brötchen, Kuchen, Torten und Gebäck. Grundlegende Informationen: Vielfältige Sorten und Geschmacksrichtungen, hergestellt aus hochwertigen Zutaten. Vorteile: Frische und Qualität; vielfältige Auswahl für unterschiedliche Geschmäcker und Bedürfnisse; traditionelle und kreative Rezepte; gesundheitsbewusste Optionen wie Vollkorn- und glutenfreie Produkte. Emotionale Faktoren: Genuss und Wohlbefinden durch leckere Backwaren; Tradition und Heimatgefühl; Freude beim Backen und Teilen mit anderen."
+    images: "Frische Brote und Gebäck in ansprechender Präsentation, Bäckereien mit traditionellen und modernen Designs, Menschen beim Genießen von Backwaren."
+  banal:
+    display: "Banales"
+    info: "Banale Orte des Alltags umfassen gewöhnliche Außenbereiche wie Straßen, Plätze und Parkflächen."
+    images: "Naturalistische, dokumentarische Fotografie, Umgebung im Jahr 2024, banale Orte, keine Menschen sichtbar, keine Objekte."

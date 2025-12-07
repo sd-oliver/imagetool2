@@ -1,0 +1,21 @@
+loras:
+  andreaspohl:
+    display: "Pohl"
+    trigger: "ANDREASPOHL"
+    additional: "male, 55 years old, no other people"
+    version: "18bbac9badf4f1b2ba6d5b99154e5f7ef85ebf511fbed9176fb9e54884e40854"
+  holgerzindt:
+    display: "Zindt"
+    trigger: "HOLGERZINDT"
+    additional: "male, 55 years old, no other people"
+    version: "711bfc3dc9cd7303bc7e6ef0383185304b77a6f8a15a7cc53cf381a4c45574bc"
+  robertpeil:
+    display: "Peil"
+    trigger: "ROBERTPEIL"
+    additional: "male, 45 years old, no other people"
+    version: "ebccd186bbf2effda77890d3ee1e769edd43d501f071fb5f6eef1a895c094f0a"
+  marcusassmuth:
+    display: "Aßmuth"
+    trigger: "MARCUSASSMUTH"
+    additional: "male, 50 years old, no other people"
+    version: "caee50a02816063c566e5271a9ae60398afb7def88292e2f04396dd5f8f539e0"

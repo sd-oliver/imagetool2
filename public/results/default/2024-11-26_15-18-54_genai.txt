@@ -1,0 +1,6 @@
+prompt: "Light painting photography: Abstract representation of AI and technology, showcasing people interacting with AI tools, creating digital artworks and engaging in innovative processes. Environment: Modern workspace with cutting-edge technology and digital interfaces, people immersed in collaborative and creative activities with AI, displaying natural expressions and a sense of wonder. Style: soft natural light, visionary and inspiring mood, dynamic lightpainting with sweeping orange lines, primary color Orange rgb(255 102 0), secondary color light gray, low saturation, subtle gradients, natural textures, lightly grainy for analog feel. Composition: harmonious composition, no distortion, eye-level perspective, straight horizon, blurred background to focus on main subjects. Details: gentle shadows for depth, middle complexity, smooth transitions, strong dynamic elements, subtle motion blur, energetic and reliable atmosphere, inspired and flexible emotional tone, natural materials, harmonious environment, Germany 2024 setting, visionary depiction of energy and movement, natural light sources, balanced and clear-defined elements."
+idea: ""
+topic: genai
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

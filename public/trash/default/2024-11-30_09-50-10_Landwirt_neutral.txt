@@ -1,0 +1,11 @@
+idea: "Landwirt"
+topic: "neutral"
+lora: ""
+ratio: "1:1"
+prompt: "Copperplate engraving. Subject: farmer, depicted with traditional attire, holding farming tools, displaying a sense of wisdom and strength. Environment: rural farmland, with neatly arranged fields and a simple barn in the background. Composition: detailed and fine construction, symmetrical arrangement, use of negative space for emphasis. Perspective: flat perspective, no depth, direct view. Lines and Shapes: fine line style, geometric forms, precise and clear lines. Textures and Patterns: smooth surface through consistent lines, focus on line drawing, no specific patterns. Level of Detail: high detail, intricate line work. Dynamics: static, stable composition. Focus: central elements highlighted, precise line guidance. Light & Shadow: high contrast, clear demarcation, no gradient, sharp shadows. Color Palette: monochrome, black, white, shades of grey. Background: plain or minimal details, emphasizes main subject. Technical Details: no depth of field, no distortion, sharp lines, no grain, even texture. Theme worlds: historical scenes, portraits, educational depictions. Emotional Tone: neutral, factual, informative, traditional, serious."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 09:50:10
+file_name: "2024-11-30_09-50-10_Landwirt_neutral.jpg"
+image_size_kb: 1243.61
+width: 2048
+height: 2048

@@ -1,0 +1,38 @@
+{% include 'header.twig' with {'title': 'Galerie'} %}
+
+<main class="container-fluid">
+
+    <div x-data="{ showModal: false, modalImage: '', modalIndex: null }">
+        <div class="gallery">
+            {% for image in images %}
+                <div id="image-{{ loop.index }}" class="gallery-item">
+                    <img src="/thumbnail?path=/results/{{ multisite }}/{{ image }}" alt="{{ image }}"
+                         @click="showModal = true; modalImage = '/results/{{ multisite }}/{{ image }}'; modalIndex = {{ loop.index }}">
+                </div>
+            {% endfor %}
+        </div>
+
+        <!-- Modal -->
+        <dialog class="modal" x-show="showModal" x-transition @click.outside="showModal = false" open>
+            <article class="modal-content">
+                <img :src="modalImage" alt="Modal Image" class="modal-image">
+                <footer>
+                    <a :href="modalImage" download>
+                        <button class="small-button spacer">Download</button>
+                    </a>
+                    <a :href="'/gallery#image-' + (modalIndex)" @click="showModal = false">
+                        <button class="small-button secondary outline spacer">Schließen</button>
+                    </a>
+                    <a :href="'/gallery?delete=' + modalImage + '#image-' + (modalIndex - 1)" class="delete-link">
+                        <button class="small-button outline secondary">
+                            <i class="fa-regular fa-trash-can"></i>
+                        </button>
+                    </a>
+                </footer>
+            </article>
+        </dialog>
+    </div>
+
+</main>
+
+{% include 'footer.twig' %}

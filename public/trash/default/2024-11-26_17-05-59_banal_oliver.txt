@@ -1,0 +1,10 @@
+prompt: "Subject: Empty urban street in 2024  
+Environment: Naturalistic, documentary style; urban setting; empty street; modern architecture; typical city elements like streetlights, benches, and crosswalks; no visible people or objects; overcast sky; muted colors; subtle play of light and shadow; slight hint of futuristic elements in building design; atmosphere of quiet and stillness.
+
+Template:  
+Create a photo or graphic that captures the essence of [Subject]. The environment should be depicted with [Environment]."
+idea: ""
+topic: banal
+lora: oliver
+ratio: "2:3"
+model: flux-1.1-pro-ultra

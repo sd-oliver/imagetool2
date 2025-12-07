@@ -1,0 +1,6 @@
+prompt: "Illustration in flat design. Subject: MIRJA_KL, female, 40 years old, no other people, professional attire, confident expression, short hair, positioned centrally, defined with sharp edges, minimal details. Environment: Modern architectural background featuring sleek buildings with large glass facades, greenery integrated into the design, clean lines, and innovative structures. Composition: Minimalist layout with effective use of negative space, Flat perspective, clear structure, Max 3 geometric shapes, asymmetrically arranged. Visual Style: Sharp, thin lines, Smooth surfaces (no textures or patterns), Static and balanced design, Modern and professional aesthetic, designed for clarity and functionality. Color Palette: Dominant Orange (RGB 250, 125, 0), supporting Gray and Black, applied with strong contrast, No gradients. Background: White. Details and Functionality: Optimized for business presentations, focus on simplicity and clarity, designed for a professional audience, dynamic yet functional aesthetic."
+idea: ""
+topic: moderne_architektur
+lora: mirja
+ratio: "1:1"
+model: flux-1.1-pro-ultra

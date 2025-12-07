@@ -1,0 +1,11 @@
+idea: ""
+topic: "neutral"
+lora: "5800i AW"
+ratio: "3:2"
+prompt: "Professional product photography. 5800I_AW (heat pump, Rectangular shape, White housing, Circular front vent, Bosch logo displayed, Compact and sleek design, Mounted on a base, Smooth edges, Minimalist aesthetic, height 1.1 m, width 1.35 m, depth 0.54 m), on a modern architecture house wall, mounted on the floor or on a thin concrete base, subject: elegantly integrated into the house's exterior, accentuating its minimalist design, subtly reflecting the surrounding environment. Environment: modern urban setting, featuring clean lines and geometric shapes, surrounded by a lush green garden, with a clear blue sky in the background, sunlight filtering through tree branches, casting soft, dynamic shadows on the wall. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-dev"
+timestamp: 2024-11-29 08:49:15
+file_name: "2024-11-29_08-49-15_neutral_5800i_AW.jpg"
+image_size_kb: 383.09
+width: 1440
+height: 960

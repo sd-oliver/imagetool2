@@ -1,0 +1,6 @@
+prompt: "isometric minimalist graphic: Teacher, virtual reality headset, guiding students, futuristic classroom. Style: isometric perspective, symmetrical element placement, clear directional flow, effective use of negative space, low-saturation colors with accents, primary color: Orange rgb(250 125 0), secondary color: Turquoise rgb(19 232 218), background: light blue-gray, no shading, thick lines, geometric forms, sharp edges, smooth surfaces, no patterns, no transparency, no typography, minimalist aesthetic, high contrast, minimal environmental details, flat with no depth, calm dynamics, functional and straightforward, educational theme, clear depiction of processes, only 3-4 objects."
+idea: "Lehrer"
+topic: bildung
+lora: 
+ratio: "3:2"
+model: flux-1.1-pro-ultra

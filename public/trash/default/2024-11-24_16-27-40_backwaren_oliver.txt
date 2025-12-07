@@ -1,0 +1,10 @@
+prompt: "Subject: A person delighting in the aroma and taste of freshly baked bread  
+Environment: Inside a rustic bakery, surrounded by a variety of artisanal breads and pastries displayed on wooden shelves. The warm, inviting atmosphere is enhanced by soft, natural lighting filtering through large windows, casting gentle shadows on the aged brick walls.  
+
+Template:  
+Create a photographic portrait capturing the essence of [Subject] in [Environment]. The image should convey a sense of warmth and appreciation for the artistry of baking, highlighting the intricate details of the bread and the person's expression of contentment. Focus on the textures and colors to evoke the freshness and quality of the baked goods."
+idea: ""
+topic: backwaren
+lora: oliver
+ratio: "1:1"
+model: flux-1.1-pro-ultra

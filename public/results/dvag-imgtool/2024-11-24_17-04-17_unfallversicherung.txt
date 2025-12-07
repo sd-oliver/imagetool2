@@ -1,0 +1,6 @@
+prompt: "Business night photography: a group of friends engaged in a safe and controlled urban parkour session, showcasing agility and teamwork. Environment: nighttime setting with soft ambient lighting. The scene takes place in a modern cityscape with well-lit skyscrapers and streetlights in the background, highlighting a sense of adventure and camaraderie. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, color accents in Red and Blue, smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
+idea: ""
+topic: unfallversicherung
+lora: 
+ratio: "1:1"
+model: flux-dev

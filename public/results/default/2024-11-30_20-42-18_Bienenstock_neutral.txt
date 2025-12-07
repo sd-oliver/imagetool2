@@ -1,0 +1,11 @@
+idea: "Bienenstock"
+topic: "neutral"
+lora: ""
+ratio: "1:1"
+prompt: "Historical Copperplate engraving. Subject: a detailed beehive with bees in various stages of activity, including bees flying around, entering, and exiting the hive. Environment: a natural setting with minimalistic elements such as a few wildflowers and grasses surrounding the hive. Composition: detailed and fine construction, use of negative space for emphasis. Perspective: flat perspective, no depth, direct view. Lines and Shapes: fine line style, geometric forms, precise and clear lines. Textures and Patterns: smooth surface through consistent lines, focus on line drawing, no specific patterns. Level of Detail: high detail, intricate line work. Dynamics: static, stable composition. Focus: central elements highlighted, precise line guidance. Light & Shadow: high contrast, clear demarcation, no gradient, sharp shadows. Color Palette: monochrome, black, white, shades of grey. Background: plain or minimal details, emphasizes main subject. Technical Details: no depth of field, no distortion, sharp lines, no grain, even texture. Theme worlds: nature, plants, animals. Emotional Tone: neutral, factual, informative, traditional, serious, historic."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 20:42:18
+file_name: "2024-11-30_20-42-18_Bienenstock_neutral.jpg"
+image_size_kb: 1139.07
+width: 2048
+height: 2048

@@ -1,0 +1,11 @@
+idea: ""
+topic: "neutral"
+lora: "5800i AW"
+ratio: "3:2"
+prompt: "Black-and-white documentary photography. Subject: 5800I_AW, heat pump, on a house wall, mounted on the floor or on a thin concrete base, prominently featured, high detail, structural focus, distance view. Environment: Urban residential area, quiet street, minimal vegetation, surrounding buildings with modern architecture, functional and clean surroundings, no cars or people. Composition: Vertical shift, shift lens, low horizon, no camera tilt, maintains perspective. Visual Style: Minimalistic, documentary, analytical, neutral lighting, soft shadows, high detail on materials. Color Palette: Black, White, low contrast, no RGB for black and white. Background: Industrial landscape, functional, unobtrusive. Details and Functionality: Emphasis on architectural details, concrete texture, steel beams, brickwork, static composition, objective documentation, passive and straightforward, no people."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-28 22:57:49
+file_name: "2024-11-28_22-57-49_neutral_5800i_AW.jpg"
+image_size_kb: 220.93
+width: 1216
+height: 832

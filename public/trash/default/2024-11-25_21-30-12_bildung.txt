@@ -1,0 +1,6 @@
+prompt: "documentary photography: students engaged in collaborative learning in a modern classroom. Environment: a contemporary classroom with interactive whiteboards, tablets, and ergonomic furniture, fostering a positive and inclusive educational atmosphere. Style: from distance, neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, symmetrical composition, no distortion, realistic textures, subdued contrast, desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
+idea: ""
+topic: bildung
+lora: 
+ratio: "1:1"
+model: flux-schnell

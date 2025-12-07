@@ -1,0 +1,7 @@
+styles:
+  day:
+    display: "Am Tag"
+    prompt: "Advertising photography at daytime. Subject: {LORA}{SUBJECT}. Environment: {ENVIRONMENT}. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, high detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents in Blue (RGB 0, 123, 192). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+  night:
+    display: "Am Abend"
+    prompt: "Advertising night photography: {LORA}{SUBJECT}. Environment: {ENVIRONMENT}. Style: asymmetrical composition with subject focus, shot at eye level, nighttime setting with soft ambient lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."

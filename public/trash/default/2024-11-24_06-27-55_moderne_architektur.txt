@@ -1,0 +1,34 @@
+prompt: "Flat Design Graphic:
+**Subject:**
+Futuristic skyscraper, solar panels, vertical gardens, dynamic façade
+
+**Environment:**
+Urban skyline, sunset glow, integrated with lush park, reflecting water bodies
+
+**Style:**
+- Minimalist composition
+- Flat perspective
+- Clear sharp lines
+- Asymmetrical arrangement
+- Geometric and flat shapes
+- Static and calm aesthetic
+- Modern and clear design
+- Emphasis on simplicity and functionality
+- Suitable for a business environment
+
+**Colors:**
+- Primary: Orange (RGB 250, 125, 0), Gray, Black
+- Background: White
+- Balanced flat colors
+
+**Details:**
+- Effective use of negative space
+- Thin, sharp lines
+- Smooth surfaces
+- No textures or patterns
+"
+idea: ""
+topic: moderne_architektur
+lora: 
+ratio: "3:2"
+model: flux-1.1-pro-ultra

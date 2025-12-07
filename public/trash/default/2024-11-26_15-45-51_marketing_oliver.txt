@@ -1,0 +1,6 @@
+prompt: "Light painting photography: OLIVER, male, 50 years old, bald head, glasses, no other people, engaged in a lively brainstorming session, surrounded by digital marketing materials, showcasing enthusiasm and creativity. Environment: modern office space with sleek furniture, digital screens displaying vibrant marketing campaigns, collaborative team atmosphere, subtle ambient lighting, Germany 2024. People engaging with dynamic lightpainting effects, natural expressions, collaborative atmosphere. Style: soft natural light, visionary and inspiring mood, dynamic lightpainting with sweeping orange lines, primary color Orange rgb(255 102 0), secondary color light gray, low saturation, subtle gradients, natural textures, lightly grainy for analog feel. Composition: harmonious composition, no distortion, eye-level perspective, straight horizon, blurred background to focus on main subjects. Details: gentle shadows for depth, middle complexity, smooth transitions, strong dynamic elements, subtle motion blur, energetic and reliable atmosphere, inspired and flexible emotional tone, natural materials, harmonious environment, Germany 2024 setting, visionary depiction of energy and movement, natural light sources, balanced and clear-defined elements."
+idea: ""
+topic: marketing
+lora: oliver
+ratio: "1:1"
+model: flux-1.1-pro-ultra

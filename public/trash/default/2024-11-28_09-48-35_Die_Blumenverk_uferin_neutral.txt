@@ -1,0 +1,11 @@
+idea: "Die Blumenverkäuferin"
+topic: "neutral"
+lora: ""
+ratio: "2:3"
+prompt: "Black-and-white frontal full-body portrait. Subject: A middle-aged female flower vendor wearing a simple apron, her hands gently holding a small bouquet of freshly cut flowers, her expression warm and inviting. Environment: A bustling outdoor market stall filled with an assortment of flowers in various stages of bloom, surrounded by rustic wooden crates and a vintage weighing scale. Composition: Central focus, eye-level perspective, flat depth of field, sharp focus on the face, straight horizon, Person looks into the camera. Visual Style: Documentary and factual, authentic, subtle lighting transitions, neutral mood, emphasis on individuality. Color Palette: Monochrome, black, white, and gray tones. Details and Functionality: Sharp textures, high detail level, natural materials, no distortion, timeless appearance."
+model: "flux-schnell"
+timestamp: 2024-11-28 09:48:35
+file_name: "2024-11-28_09-48-35_Die_Blumenverk_uferin_neutral.jpg"
+image_size_kb: 148.08
+width: 832
+height: 1216

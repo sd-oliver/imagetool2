@@ -1,0 +1,6 @@
+prompt: "documentary photography: colorful graffiti wall, urban art, vibrant designs, street corner. Environment: quiet city street, early morning light, empty sidewalks, subtle shadows, urban serenity. Style: neutral, soft natural light, even lighting, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, extremly desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry, subtle shadows, smooth transition."
+idea: ""
+topic: banal
+lora: 
+ratio: "16:9"
+model: flux-1.1-pro-ultra

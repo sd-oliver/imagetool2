@@ -1,0 +1,6 @@
+prompt: "Black-and-white documentary photography. Subject: Modern architecture with clear lines, large glass surfaces, and innovative designs, emphasizing sustainability and harmony with nature, high detail, structural focus, symmetrical, distance view. Environment: Urban landscape featuring modern architecture, integrated with natural elements, minimal distraction, grey sky, no sun. Composition: Symmetrical, straight lines, no distortion, shift lens perspective, horizon in lower quarter. Visual Style: Minimalistic, documentary, analytical, neutral lighting, soft shadows, high detail on materials. Color Palette: Black, White, low contrast, no RGB for black and white. Background: Industrial landscape with modern architectural elements, functional, unobtrusive. Details and Functionality: Emphasis on architectural details, concrete texture, steel beams, glass surfaces, static composition, objective documentation, passive and straightforward, no people."
+idea: ""
+topic: moderne_architektur
+lora: 
+ratio: "1:1"
+model: flux-schnell

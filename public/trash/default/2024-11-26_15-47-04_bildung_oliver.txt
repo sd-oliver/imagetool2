@@ -1,0 +1,6 @@
+prompt: "Light painting photography: OLIVER, male, 50 years old, bald head, glasses, no other people, engaged in a collaborative learning session, using a digital tablet, surrounded by modern educational tools. Environment: a bright and spacious classroom with natural light streaming in through large windows, state-of-the-art technology like interactive whiteboards and VR headsets, bookshelves filled with educational resources, learners of various ages engaged in digital learning activities, vibrant and positive educational atmosphere. Style: soft natural light, visionary and inspiring mood, dynamic lightpainting with sweeping orange lines, primary color Orange rgb(255 102 0), secondary color light gray, low saturation, subtle gradients, natural textures, lightly grainy for analog feel. Composition: harmonious composition, no distortion, eye-level perspective, straight horizon, blurred background to focus on main subjects. Details: gentle shadows for depth, middle complexity, smooth transitions, strong dynamic elements, subtle motion blur, energetic and reliable atmosphere, inspired and flexible emotional tone, natural materials, harmonious environment, Germany 2024 setting, visionary depiction of energy and movement, natural light sources, balanced and clear-defined elements."
+idea: ""
+topic: bildung
+lora: oliver
+ratio: "1:1"
+model: flux-1.1-pro-ultra

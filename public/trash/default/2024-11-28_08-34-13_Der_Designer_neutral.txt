@@ -1,0 +1,10 @@
+prompt: "Black-and-white frontal full-body portrait. Subject: A creative and thoughtful designer, wearing simple yet stylish attire, holding a sketchbook and pencil. Environment: A minimalist studio with a large drafting table, scattered design tools, and mood boards on the walls. Composition: Central focus, eye-level perspective, flat depth of field, sharp focus on the face, straight horizon, Person looks into the camera. Visual Style: Documentary and factual, authentic, subtle lighting transitions, neutral mood, emphasis on individuality. Color Palette: Monochrome, black, white, and gray tones. Details and Functionality: Sharp textures, high detail level, natural materials, no distortion, timeless appearance."
+idea: "Der Designer"
+topic: "neutral"
+lora: ""
+ratio: "2:3"
+model: "flux-schnell"
+timestamp: "2024-11-28 08:34:13"
+file_name: "2024-11-28_08-34-13_Der_Designer_neutral.jpg"
+image_size_kb: 112.68
+resolution: 832x1216

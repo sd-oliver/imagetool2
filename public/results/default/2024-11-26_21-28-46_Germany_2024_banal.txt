@@ -1,0 +1,6 @@
+prompt: "Black-and-white documentary photography. Subject: Ordinary urban street corner in Germany, 2024, high detail, structural focus, distance view. Environment: Quiet residential area, functional, minimal distraction, grey sky, no sun. Composition: Vertical shift, shift lens, low horizon, no camera tilt, maintains perspective. Visual Style: Minimalistic, documentary, analytical, neutral lighting, soft shadows, high detail on materials. Color Palette: Black, White, low contrast, no RGB for black and white. Background: Urban residential landscape, functional, unobtrusive. Details and Functionality: Emphasis on architectural details, asphalt texture, street signs, building facades, static composition, objective documentation, passive and straightforward, no people."
+idea: "Germany, 2024"
+topic: banal
+lora: 
+ratio: "16:9"
+model: flux-1.1-pro-ultra

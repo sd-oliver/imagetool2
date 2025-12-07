@@ -1,0 +1,11 @@
+idea: ""
+topic: "lifestyle"
+lora: ""
+ratio: "3:2"
+prompt: "Advertising photography at daytime. Subject: A modern German family relaxing in their living room. Environment: Spacious, minimalistic, and high-quality private living space with contemporary furniture, soft ambient lighting, and a large window showcasing a serene view of a German landscape. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, high detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents in Blue (RGB 0, 123, 192). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-29 09:37:10
+file_name: "2024-11-29_09-37-10_lifestyle.jpg"
+image_size_kb: 469.76
+width: 2496
+height: 1664

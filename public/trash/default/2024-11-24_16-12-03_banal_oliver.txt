@@ -1,0 +1,6 @@
+prompt: "{"subject": "individual, contemplative pose, thoughtful expression, engaged with surroundings","environment": "urban street, overcast sky, soft natural light, dynamic angles, textures of concrete and brick"}"
+idea: ""
+topic: banal
+lora: oliver
+ratio: "1:1"
+model: flux-1.1-pro-ultra

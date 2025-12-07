@@ -1,0 +1,6 @@
+prompt: "Black-and-white portrait photography. OLIVER, male, 50 years old, bald head, glasses, no other people, deeply engaged in reading a book, with a thoughtful expression, embodying lifelong learning and intellectual curiosity. Person looks into the camera. Environment: A modern library setting with sleek bookshelves, digital screens displaying educational content, and natural light filtering through large windows. Composition: Central focus, eye-level perspective, flat depth of field, sharp focus on the face, straight horizon. Visual Style: Documentary and factual, authentic, subtle lighting transitions, neutral mood, emphasis on individuality. Color Palette: Monochrome, black, white, and gray tones. Background: Minimalist background, focus on the subject, stable and calm ambiance. Details and Functionality: Sharp textures, high detail level, natural materials, no distortion, timeless appearance."
+idea: ""
+topic: bildung
+lora: oliver
+ratio: "2:3"
+model: flux-1.1-pro-ultra

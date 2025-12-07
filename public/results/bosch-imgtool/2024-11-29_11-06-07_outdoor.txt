@@ -1,0 +1,11 @@
+idea: ""
+topic: "outdoor"
+lora: ""
+ratio: "3:2"
+prompt: "Advertising night photography: a modern single-family home with large glass windows and warm interior lights glowing, surrounded by a well-maintained garden. Environment: a peaceful suburban neighborhood in Germany, 2024, with neatly trimmed hedges, cobblestone paths, and ambient street lighting casting gentle shadows. Style: asymmetrical composition with subject focus, shot at eye level, nighttime setting with soft ambient lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-29 11:06:07
+file_name: "2024-11-29_11-06-07_outdoor.jpg"
+image_size_kb: 433.17
+width: 2496
+height: 1664

@@ -1,0 +1,11 @@
+idea: "Wärmepumpe auf dem Mars"
+topic: "neutral"
+lora: "5800i AW"
+ratio: "1:1"
+prompt: "professional product photography. 5800I_AW, heat pump, futuristic heat pump design blending seamlessly with Martian landscape. Environment: rugged Martian terrain with reddish soil, distant rocky outcrops, and a thin, dusty atmosphere. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, golden sunlight as the light source, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents: Orange (RGB 250, 125, 0) and Turquoise rgb(0 115 103). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-28 21:28:18
+file_name: "2024-11-28_21-28-18_W_rmepumpe_auf_dem_Mars_neutral_5800i_AW.jpg"
+image_size_kb: 155.89
+width: 1024
+height: 1024

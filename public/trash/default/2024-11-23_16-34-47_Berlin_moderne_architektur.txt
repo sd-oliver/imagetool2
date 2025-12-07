@@ -1,0 +1,6 @@
+prompt: "Business night photography: Futuristic skyscraper, glass facade, vertical gardens, solar panels. Environment: nighttime setting with soft ambient lighting. Berlin cityscape, sunset, blend of old and new architecture, eco-friendly atmosphere, dynamic urban life. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, color accents in Red and Blue, smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
+idea: "Berlin"
+topic: moderne_architektur
+lora: 
+ratio: "16:9"
+model: flux-schnell

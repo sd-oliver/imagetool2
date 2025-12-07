@@ -1,0 +1,29 @@
+{% include 'header.twig' with {'name': name} %}
+
+<main class="container" style="display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; height: 100vh;" x-data="{ blur: false, buttonText: 'Generieren' }">
+
+    {% if errorMessage %}
+    <hgroup>
+      <h2>{{ errorMessage }}</h2>
+      <p>Bitte Nutzername und Paßwort überprüfen.</p>
+    {% else %}
+    </hgroup>
+    <hgroup>
+      <h1>{{ headline }}</h1>
+      <p>{{ subline }}</p>
+    </hgroup>
+    {% endif %}
+
+    <!-- Formular -->
+    <form method="post" action="/login.php">
+            <fieldset :role="window.innerWidth <= 1024 ? '' : 'group'">
+
+                <input type="user" name="user" placeholder="Nutzer:in" aria-label="Text">
+                <input type="password" name="password" placeholder="Paßwort" aria-label="Paßwort">
+
+            <input type="submit" value="Login" />
+        </fieldset>
+    </form>
+</main>
+
+{% include 'footer.twig' %}

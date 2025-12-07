@@ -1,0 +1,11 @@
+idea: "Modernes Architektenhaus mit Wärmepumpe"
+topic: "neutral"
+lora: "5800i AW"
+ratio: "3:2"
+prompt: "business photography. Subject: 5800I_AW (heat pump, Rectangular shape with rounded edges, Matte white housing, Prominent circular vent with concentric grille design, Bosch logo subtly displayed on the front panel, Compact and modern aesthetic, Mounted on a concrete or metal base for stability, Designed for outdoor environments with weather-resistant features, Smooth and minimalist surface without visible screws or joints, Quiet and efficient design suitable for residential settings, height 1.1 m, width 1.35 m, depth 0.54 m), on a modern architecture house wall, mounted on the floor or on a thin concrete base, modern architectural house with heat pump. Environment: sleek, minimalist garden with manicured lawns and strategically placed ornamental plants, large glass windows reflecting the sky, modern outdoor furniture in the background, subtle integration with nature, creating a harmonious blend of technology and the natural world. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, high detail level, soft subtle textures, professional and confident visual style. Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-dev"
+timestamp: 2024-11-29 08:56:18
+file_name: "2024-11-29_08-56-18_Modernes_Architektenhaus_mit_W_rmepumpe_neutral_5800i_AW.jpg"
+image_size_kb: 310.84
+width: 1440
+height: 960

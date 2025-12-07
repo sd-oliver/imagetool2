@@ -1,0 +1,11 @@
+idea: ""
+topic: "backwaren"
+lora: ""
+ratio: "1:1"
+prompt: "Black-and-white frontal full-body portrait. Subject: A baker showcasing freshly baked bread and pastries, dressed in traditional bakery attire, with a warm and inviting demeanor. Environment: A bakery setting, combining elements of traditional and modern design, displaying a variety of breads and pastries in an aesthetically pleasing manner. Composition: Central focus, Formal composition, Minimal distractions. Perspective: Eye-level angle, Natural perspective, No distortion. Lines and Shapes: Clean lines, Balanced shapes, Symmetrical alignment. Textures and Patterns: Sharp textures, Natural materials, Timeless surfaces. Level of Detail: High detail, Emphasized character traits. Dynamic: Static composition, Calm presence. Focus: Sharp facial focus, Central figure clarity, No blurring. Light & Shadow: Natural or soft studio light, Moderate intensity, Soft transitions, Gentle shadows. Color Palette: Black, White, Gray, Smooth gradients. Technical Details: Sharp depth of field, No distortion, Clear visibility, Medium contrast, No film grain. Theme worlds: Social documentation, Human identity, Professional diversity. Emotional Tone: Neutral presentation, Honest depiction, Serious atmosphere, Authentic representation, Unembellished imagery."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 09:47:37
+file_name: "2024-11-30_09-47-37_backwaren.jpg"
+image_size_kb: 340.83
+width: 2048
+height: 2048

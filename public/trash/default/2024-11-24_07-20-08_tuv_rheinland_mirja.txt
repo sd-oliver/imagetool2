@@ -1,0 +1,30 @@
+prompt: "**Flat Design Graphic**
+- Subject: MIRJA_KL, female, 40 years old, no other people, professional, confident, engaged in discussion, holding a tablet
+- Environment: modern industrial lab, advanced equipment, warm soft lighting, collaborative atmosphere, subtle color accents
+
+### 1. Composition
+- Minimalist layout with effective use of negative space
+- Flat perspective, clear structure
+- Asymmetrical arrangement with geometric shapes
+
+### 2. Visual Style
+- Sharp, thin lines
+- Smooth surfaces (no textures or patterns)
+- Static and balanced design
+- Modern and professional aesthetic
+
+### 3. Color Palette
+- Only Orange (RGB 250, 125, 0), Gray, Black
+- Background: White
+- No gradients
+
+### 4. Details and Functionality
+- Emphasis on simplicity and clarity
+- Design optimized for business contexts
+- Focus on functionality over ornamentation
+"
+idea: ""
+topic: tuv_rheinland
+lora: mirja
+ratio: "1:1"
+model: flux-1.1-pro-ultra

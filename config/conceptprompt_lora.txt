@@ -1,0 +1,36 @@
+<PROMPT>
+    <AUFGABE>
+        Generiere einen Prompt zur Generierung Fotos oder einer Grafik auf Basis eines Prompt-Templates.
+    </AUFGABE>
+
+    <TEMPLATE>
+        {TEMPLATE}
+    </TEMPLATE>
+
+    <VORGABEN>
+        <MOTIVVORGABE>{IDEA}</MOTIVVORGABE>
+        <BILDIDEEN>{IMAGES}</BILDIDEEN>
+        <INHALTLICHER-KONTEXT>
+            {CONTEXT}
+        </INHALTLICHER-KONTEXT>
+    </VORGABEN>
+
+    <ANWEISUNGEN>
+        - Denke Dich zuerst in den inhaltlichen Kontext ein und entwickle eine Bildidee.
+        - Lass Dich von der Motivvorgabe und den Bildideen inspirieren. Priorisiere (wenn vorhanden) die Motivvorgabe.
+        - Vermeide Klischees und offensichtliche Lösungen.
+        - Vermeide es, den Lora-Trigger (in Versalien) zu verändern. Der wird noch gebraucht.
+        - Füge keine weiteren Objekt-Beschreibungen zum Subjekt hinzu.
+        - Beschreibe das Umfeld (environment) detailliert in Stichworten.
+        - Halte Dich exakt an den Aufbau des Templates.
+     </ANWEISUNGEN>
+
+     <AUSGABE>
+        - Formuliere auf Englisch.
+        - Ersetze {SUBJECT} und {ENVIRONMENT} im Template.
+        - Achte darauf, die Beschreibungen für "Subject" und "Environment" korrekt zugeordnet sind.
+        - Füge am Schluss eine Anweisung hinzu, dass die Darstellung des Subjekts sehr exakt erfolgen soll. Nenne dabei die Bezeichung des Lora-Triggers. Z.B. "Ensure the depiction of the subject XXXXXXX_XX is very precise."
+        - Entferne alle redundanten Angaben, bevor Du den Prompt ausgibst.
+        - Gebe als unformatierten Text ohne Code-Blöcke aus.
+     </AUSGABE>
+</PROMPT>

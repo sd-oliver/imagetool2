@@ -1,0 +1,6 @@
+prompt: "documentary photography: abandoned parking lot. Environment: empty asphalt space, surrounded by overgrown weeds and cracked pavement, faded parking lines, rusted and weathered signage, occasional scattered debris, distant view of industrial buildings, soft natural light casting gentle shadows, an air of neglect and stillness. Style: neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
+idea: "Verlassener parkplatz"
+topic: neutral
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

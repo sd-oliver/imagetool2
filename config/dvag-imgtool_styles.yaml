@@ -1,0 +1,7 @@
+styles:
+  day:
+    display: "Am Tag"
+    prompt: "business photography. Subject: {LORA}{SUBJECT}. Environment: {ENVIRONMENT}. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, golden sunlight as the light source, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents: Gold rgb(250 208 2) and Turquoise rgb(0 115 103). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+  night:
+    display: "Am Abend"
+    prompt: "Business night photography: {LORA}{SUBJECT}. Environment: nighttime setting with soft ambient lighting. {ENVIRONMENT}. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, color accents in Red and Blue, smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."

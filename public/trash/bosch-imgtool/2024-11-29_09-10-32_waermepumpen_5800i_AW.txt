@@ -1,0 +1,11 @@
+idea: ""
+topic: "waermepumpen"
+lora: "5800i AW"
+ratio: "3:2"
+prompt: "Advertising photography at daytime. Subject: 5800I_AW (heat pump, height 1.1 m, width 1.3 m, depth 0.5 m), mounted on a thin concrete base. Positioned on the outside wall of a house., visible in the foreground, seamlessly integrated into the house's modern architecture, showing its sleek and compact design. Environment: modern single-family home with a well-maintained garden, featuring a mix of vibrant flowerbeds and lush green lawns, surrounded by wooden fences for privacy. The house has a façade of light-colored plaster with wooden accents, creating a warm and inviting atmosphere. The setting is serene and family-friendly, with a patio area visible in the background, suggesting a space for relaxation and family activities. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, high detail level, soft subtle textures, professional and confident visual style. Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-schnell"
+timestamp: 2024-11-29 09:10:32
+file_name: "2024-11-29_09-10-32_waermepumpen_5800i_AW.jpg"
+image_size_kb: 443.15
+width: 1440
+height: 960

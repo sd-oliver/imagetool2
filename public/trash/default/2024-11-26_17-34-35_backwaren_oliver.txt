@@ -1,0 +1,6 @@
+prompt: "Black-and-white frontal full-body portrait. OLIVER, male, 50 years old, bald head, glasses, no other people, enjoying a freshly baked croissant with a look of satisfaction. Environment: Rustic bakery with wooden shelves, filled with various types of bread and pastries, warm ambient lighting, traditional baking tools in the background, a large window letting in natural light. Composition: Central focus, eye-level perspective, flat depth of field, sharp focus on the face, straight horizon, Person looks into the camera. Visual Style: Documentary and factual, authentic, subtle lighting transitions, neutral mood, emphasis on individuality. Color Palette: Monochrome, black, white, and gray tones. Details and Functionality: Sharp textures, high detail level, natural materials, no distortion, timeless appearance."
+idea: ""
+topic: backwaren
+lora: oliver
+ratio: "2:3"
+model: flux-1.1-pro-ultra

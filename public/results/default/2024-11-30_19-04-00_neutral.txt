@@ -1,0 +1,11 @@
+idea: ""
+topic: "neutral"
+lora: ""
+ratio: "1:1"
+prompt: "Black-and-white landscape photography. Subject: a solitary ancient oak tree standing resiliently on a windswept hill. Environment: a vast, open meadow with gentle undulating hills, dotted with wildflowers and bordered by a distant line of misty mountains. Composition: symmetrical composition, rule of thirds, expansive landscapes. Perspective: low vantage point, wide-angle shot, high horizon. Lines and Shapes: minimal distortion, natural lines, clear forms. Textures and Patterns: sharp details, natural textures, rock and plant structures. Level of Detail: highly detailed, high resolution. Dynamic: static composition, serene scenes. Focus: depth throughout scene, foreground-background contrast, clarity across scene. Light & Shadow: natural sunlight, soft light, high contrast, dramatic shadows, early or late day. Color Palette: black, white, grayscale, rich gradations, smooth transitions. Background: not applicable. Technical Details: deep depth of field, minimal distortion, sharp focus, natural formations, low horizon emphasis. Theme worlds: national parks, mountains, valleys. Emotional Tone: sublimity, awe, tranquility, majestic nature, timeless beauty."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 19:04:00
+file_name: "2024-11-30_19-04-00_neutral.jpg"
+image_size_kb: 872.41
+width: 2048
+height: 2048

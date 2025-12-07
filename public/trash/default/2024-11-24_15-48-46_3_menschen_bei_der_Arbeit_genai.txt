@@ -1,0 +1,6 @@
+prompt: "documentary photography: innovative AI tools in action, three people working with advanced technology. Environment: a modern digital workspace with abstract representations of AI and technology, showcasing generated artworks and digital innovations. Style: neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, extremely desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
+idea: "3 menschen bei der Arbeit"
+topic: genai
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

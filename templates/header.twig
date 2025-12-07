@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+    <html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="color-scheme" content="light dark" />
+        <meta name="msapplication-TileColor" content="#ffffff">
+        <meta name="msapplication-TileImage" content="/img/ms-icon-144x144.png">
+        <meta name="theme-color" content="#ffffff">
+        <title>{{ name }} | {{ title }}</title>
+        <link rel="stylesheet" href="/css/pico.min.css">
+        <link rel="stylesheet" href="/css/default.css">
+        <link rel="stylesheet" href="/multisites/{{ multisite }}/custom.css">
+        <link rel="stylesheet" href="/css/fontawesome.css">
+        <link rel="stylesheet" href="/css/regular.css">
+        <link rel="apple-touch-icon" sizes="57x57" href="/img/apple-icon-57x57.png">
+        <link rel="apple-touch-icon" sizes="60x60" href="/img/apple-icon-60x60.png">
+        <link rel="apple-touch-icon" sizes="72x72" href="/img/apple-icon-72x72.png">
+        <link rel="apple-touch-icon" sizes="76x76" href="/img/apple-icon-76x76.png">
+        <link rel="apple-touch-icon" sizes="114x114" href="/img/apple-icon-114x114.png">
+        <link rel="apple-touch-icon" sizes="120x120" href="/img/apple-icon-120x120.png">
+        <link rel="apple-touch-icon" sizes="144x144" href="/img/apple-icon-144x144.png">
+        <link rel="apple-touch-icon" sizes="152x152" href="/img/apple-icon-152x152.png">
+        <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-icon-180x180.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/img/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+        <link rel="manifest" href="/manifest.json">
+
+        <script src="/js/alpine.min.js" defer></script>
+    </head>
+    <body>
+        {% if auth %}
+        <nav class="container-fluid" x-data="{ showModal: false }">
+            <ul class="hide-on-mobile">
+                <li></li>
+            </ul>
+            <ul>
+                <li>
+                    <a href="/"><button class="nav-button {% if title == "Generator" %}contrast{% endif %}"><i class="fa-regular fa-sparkles"></i> Generator</button></a>
+
+                    <a href="/gallery"><button class="nav-button {% if title == "Galerie" %}contrast{% endif %}"><i class="fa-regular fa-grid"></i> Galerie</button></a>
+                </li>
+                <li>
+                    <a href="#" data-theme-switcher="light"><button class="secondary outline nav-button hide-on-mobile"><i class="fa-regular fa-sun"></i></button></a>
+
+                    <a href="#" data-theme-switcher="dark"><button class="secondary outline nav-button hide-on-mobile"><i class="fa-regular fa-moon"></i></button></a>
+
+                    <a href="/logout" title="Logout"><button class="secondary outline nav-button"><i class="fa-regular fa-right-from-bracket"></i></button></a>
+                </li>
+            </ul>
+            <ul>
+                <li>
+                    {% if errorMessage %}
+                        <button class="secondary outline nav-button hide-on-mobile"><i class="fa-regular fa-memo-circle-info" @click="showModal = true"></i></button>
+                        <dialog x-show="showModal" x-transition @click.outside="showModal = false" open>
+                            <article>
+                                <header>
+                                    <button aria-label="Close" rel="prev" @click="showModal = false"></button>
+                                    <p>
+                                    <strong>Debug/Error</strong>
+                                    </p>
+                                </header>
+                                {{ errorMessage|raw }}
+                            </article>
+                        </dialog>
+                    {% endif %}
+                </li>
+            </ul>
+        </nav>
+        {% endif %}

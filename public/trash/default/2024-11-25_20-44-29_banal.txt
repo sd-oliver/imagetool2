@@ -1,0 +1,6 @@
+prompt: "documentary photography: a deserted urban parking lot. Environment: an empty city street at dawn, surrounded by tall, modern buildings, with a few scattered trees and bushes, concrete pavement, clean but with faint tire marks, dimly lit by streetlights, subtle reflections on the building windows. Style: from distance, neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, symmetrical composition, no distortion, realistic textures, subdued contrast, desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
+idea: ""
+topic: banal
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

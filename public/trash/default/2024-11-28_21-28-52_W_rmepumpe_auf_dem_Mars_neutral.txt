@@ -1,0 +1,11 @@
+idea: "Wärmepumpe auf dem Mars"
+topic: "neutral"
+lora: ""
+ratio: "3:2"
+prompt: "professional product photography. Subject: heat pump on Mars. Environment: Martian landscape with red rocky terrain and distant dust storms. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, golden sunlight as the light source, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents: Orange (RGB 250, 125, 0) and Turquoise rgb(0 115 103). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-28 21:28:52
+file_name: "2024-11-28_21-28-52_W_rmepumpe_auf_dem_Mars_neutral.jpg"
+image_size_kb: 538.78
+width: 2496
+height: 1664

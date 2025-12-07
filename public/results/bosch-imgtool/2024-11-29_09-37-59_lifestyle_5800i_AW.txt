@@ -1,0 +1,11 @@
+idea: ""
+topic: "lifestyle"
+lora: "5800i AW"
+ratio: "3:2"
+prompt: "Advertising photography at daytime. Subject: 5800I_AW (heat pump, height 1.1 m, width 1.3 m, depth 0.5 m), mounted on a thin concrete base. Positioned on the outside wall of a house, blending seamlessly with modern architecture, sleek design, and minimalistic lines, enhancing the aesthetic appeal of the exterior. Environment: spacious, high-end, and minimalist private rooms such as living room, kitchen, and bathroom, featuring warm wooden flooring, large windows allowing natural light, modern furniture in soft neutral tones, and subtle decor elements that reflect a contemporary German home in 2024, with a relaxed and positive atmosphere that invites comfort and warmth. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, high detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents in Blue (RGB 0, 123, 192). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-29 09:37:59
+file_name: "2024-11-29_09-37-59_lifestyle_5800i_AW.jpg"
+image_size_kb: 360.68
+width: 1440
+height: 960

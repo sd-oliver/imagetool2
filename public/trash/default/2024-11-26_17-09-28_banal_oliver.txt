@@ -1,0 +1,7 @@
+prompt: "Subject: A street corner in a suburban neighborhood  
+Environment: A quiet, empty street in a residential area, featuring an intersection of two roads. The scene includes neatly trimmed grass, a few scattered fallen leaves, and typical suburban houses in the background. The houses have brick facades, small front yards, and driveways leading to closed garages. There are street signs, a lone streetlight, and a sidewalk that stretches along both sides of the street. The sky is overcast, suggesting a calm, cloudy day in 2024. There are no vehicles or people in sight, emphasizing the stillness and banality of the setting."
+idea: ""
+topic: banal
+lora: oliver
+ratio: "2:3"
+model: flux-1.1-pro-ultra

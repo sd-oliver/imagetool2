@@ -1,0 +1,7 @@
+prompt: "Black-and-white frontal full-body portrait. Subject: A flower seller, an elderly woman with a weathered face, wearing a simple, worn apron over a modest dress, holding a small bouquet of wildflowers. Environment: A bustling outdoor market, with a backdrop of various flower stalls filled with an assortment of blooms, lightly blurred to keep the focus on the subject. Composition: Central focus, eye-level perspective, flat depth of field, sharp focus on the face, straight horizon, Person looks into the camera. Visual Style: Documentary and factual, authentic, subtle lighting transitions, neutral mood, emphasis on individuality. Color Palette: Monochrome, black, white, and gray tones. Details and Functionality: Sharp textures, high detail level, natural materials, no distortion, timeless appearance."
+model: "flux-schnell"
+timestamp: 2024-11-28 09:47:29
+file_name: "2024-11-28_09-47-29_Die_Blumenverk_uferin_neutral.jpg"
+image_size_kb: 152.95
+width: 832
+height: 1216

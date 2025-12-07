@@ -1,0 +1,6 @@
+prompt: "Illustration in flat design. Subject: Urban street corner with a single vintage lamp post, positioned centrally, defined with sharp edges, minimal details. Environment: Quiet cityscape with empty sidewalks and a few parked cars, featuring a structured layout with a clean and professional setting. Composition: Minimalist layout with effective use of negative space, Flat perspective, clear structure, Max 3 geometric shapes, asymmetrically arranged. Visual Style: Sharp, thin lines, Smooth surfaces (no textures or patterns), Static and balanced design, Modern and professional aesthetic, designed for clarity and functionality. Color Palette: Dominant Orange (RGB 250, 125, 0), supporting Gray and Black, applied with strong contrast, No gradients. Background: White. Details and Functionality: Optimized for business presentations, focus on simplicity and clarity, designed for a professional audience, dynamic yet functional aesthetic."
+idea: ""
+topic: banal
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

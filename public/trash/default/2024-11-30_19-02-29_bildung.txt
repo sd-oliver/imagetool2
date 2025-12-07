@@ -1,0 +1,11 @@
+idea: ""
+topic: "bildung"
+lora: ""
+ratio: "1:1"
+prompt: "Minimalist isometric vector graphic. Subject: A diverse group of students engaged in learning, with one student using a digital tablet, another reading a book, and a third taking notes. Environment: A modern classroom setting with sleek desks, a digital smartboard, and a few scattered books. Composition: isometric perspective, symmetrical arrangement, effective use of whitespace. Perspective: isometric view, no shadows, flat design. Lines and Shapes: thick lines, geometric shapes, sharp edges. Textures and Patterns: smooth texture, no patterns, no transparency. Level of Detail: minimalist, reduced complexity, 2-3 objects placed freely. Focus: functional, clear imagery. Light & Shadow: no shadows, flat colors, consistent lighting, no depth effects. Color Palette: shades of grey and black, color accents in Orange rgb(250 125 0), no gradients. Background: white, no plinth. Technical Details: no depth of field, no distortions, no grain, sharp edges, no transparency effects. Theme worlds: education, technology, informative. Emotional Tone: functional, factual, direct, clear, instructional."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 19:02:29
+file_name: "2024-11-30_19-02-29_bildung.jpg"
+image_size_kb: 234.81
+width: 2048
+height: 2048

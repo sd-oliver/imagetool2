@@ -1,0 +1,6 @@
+prompt: "business photography. Subject: modern wooden tower. Environment: cityscape with modern architecture featuring clean lines, large glass surfaces, and innovative designs, harmoniously integrated into nature. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, golden sunlight as the light source, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents: Orange (RGB 250, 125, 0) and Turquoise rgb(0 115 103). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+idea: "Moderner Turm aus Holz"
+topic: moderne_architektur
+lora: 
+ratio: "2:3"
+model: flux-1.1-pro-ultra

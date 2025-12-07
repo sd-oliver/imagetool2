@@ -1,0 +1,6 @@
+prompt: "Isometric minimalist graphic: three people working with AI tools. Level of detail: minimalistic, only 3-4 objects. Style: isometric perspective, symmetrical element placement, clear directional flow, effective use of negative space. Colors: Orange rgb(250 125 0), Gray and Black, background: white, no shading, thick lines, geometric forms, sharp edges, smooth surfaces, no patterns, no transparency, no typography, minimalist aesthetic, high contrast, minimal environmental details, flat with no depth, calm dynamics, functional and straightforward."
+idea: "3 menschen bei der Arbeit"
+topic: genai
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

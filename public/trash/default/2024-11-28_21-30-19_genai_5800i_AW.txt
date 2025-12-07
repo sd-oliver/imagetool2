@@ -1,0 +1,11 @@
+idea: ""
+topic: "genai"
+lora: "5800i AW"
+ratio: "3:2"
+prompt: "professional product photography. 5800I_AW, heat pump, an abstract representation of AI and technology. Environment: a modern, minimalist workspace with sleek surfaces and digital screens displaying dynamic data visualizations. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, golden sunlight as the light source, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents: Orange (RGB 250, 125, 0) and Turquoise rgb(0 115 103). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-28 21:30:19
+file_name: "2024-11-28_21-30-19_genai_5800i_AW.jpg"
+image_size_kb: 153.91
+width: 1216
+height: 832

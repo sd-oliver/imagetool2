@@ -1,0 +1,11 @@
+idea: ""
+topic: "waermepumpen"
+lora: "5800i AW"
+ratio: "1:1"
+prompt: "business photography. Subject: 5800I_AW, heat pump, on a modern architecture house wall, height 1.1 m, width 1.35 m, depth 0.54 m, mounted on the floor or on a thin concrete base, sleek modern design with minimalistic lines, subtle matte finish, blends seamlessly with the house's facade. Environment: a well-maintained garden featuring lush greenery, a variety of colorful flower beds, a neatly trimmed lawn, and decorative hedges providing privacy, the house exterior showcases a combination of wood and light-colored plaster, with a cozy patio area nearby, designed for family relaxation. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, golden sunlight as the light source, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-dev"
+timestamp: 2024-11-29 05:11:39
+file_name: "2024-11-29_05-11-39_waermepumpen_5800i_AW.jpg"
+image_size_kb: 353.4
+width: 1024
+height: 1024

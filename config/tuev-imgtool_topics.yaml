@@ -1,0 +1,45 @@
+topics:
+  sicherheit:
+    display: "Sicherheit"
+    info: "Sicherheit und Zertifizierung gewährleisten, dass Produkte und Prozesse den Standards entsprechen. Vorteile: Risikominimierung, Schutz der Verbraucher, Marktvertrauen. Emotionale Faktoren: Vertrauen, Sicherheit, Zufriedenheit."
+    images: "Ingenieure bei der Qualitätssicherung oder Inspektion. Realistische Situationen. Keine Utopie. Keine Symbole."
+
+  nachhaltigkeit:
+    display: "Nachhaltigkeit"
+    info: "Nachhaltigkeit fördert den verantwortungsvollen Umgang mit Ressourcen und schützt die Umwelt. Vorteile: Ökologischer Schutz, erneuerbare Energien, Lebensqualität. Emotionale Faktoren: Stolz, Hoffnung, Zufriedenheit."
+    images: "Ingenieure, die mit Umwelttechnologien arbeiten. Realistische Situationen. Keine Utopie. Keine Symbole."
+
+  digitalisierung:
+    display: "Innovation"
+    info: "Digitalisierung und Innovation verbessern Effizienz und Wettbewerbsfähigkeit. Vorteile: Automatisierung, globale Märkte, neue Geschäftsmodelle. Emotionale Faktoren: Begeisterung, Vertrauen, Neugier."
+    images: "Programmierer oder IT-Fachkräfte bei der Arbeit. Realistische Situationen. Keine Utopie. Keine Symbole."
+
+  mobilität:
+    display: "Mobilität"
+    info: "Mobilität gewährleistet sicheren und effizienten Transport von Personen und Gütern. Vorteile: Verkehrssicherheit, Lieferkettenoptimierung, Emissionsreduktion. Emotionale Faktoren: Freiheit, Vertrauen, Zufriedenheit."
+    images: "Ingenieure bei der Arbeit mit Zügen, Elektrofahrzeugen oder in Logistikzentren. Realistische Situationen. Keine Utopie. Keine Symbole."
+
+  gesundheit:
+    display: "Gesundheit"
+    info: "Gesundheit und Hygiene fördern Wohlbefinden und verhindern Krankheiten. Vorteile: Infektionsschutz, Hygienestandards, Lebensqualität. Emotionale Faktoren: Sicherheit, Wohlbefinden, Vertrauen."
+    images: "Ärzte oder Pflegefachkräfte bei der Arbeit. Realistische Situationen. Keine Utopie. Keine Symbole."
+
+  industrie:
+    display: "Industrie"
+    info: "Industrie und Technik treiben Innovation und wirtschaftliches Wachstum voran. Vorteile: Effizienz, Qualität, Arbeitsplatzschaffung. Emotionale Faktoren: Bewunderung, Vertrauen, Stolz."
+    images: "Ingenieure bei der Arbeit in Fabriken. Auch: Roboter. Realistische Situationen. Keine Utopie. Keine Symbole."
+
+  bildung:
+    display: "Bildung"
+    info: "Bildung fördert Wissen und Fähigkeiten für persönliche und berufliche Ziele. Vorteile: Beschäftigungsfähigkeit, Kreativität, soziale Integration. Emotionale Faktoren: Erfüllung, Motivation, Selbstbewusstsein."
+    images: "Lehrer und Schüler in der Erwachsenenbildung in Präsenz oder online. Realistische Situationen. Keine Utopie. Keine Symbole."
+
+  energie:
+    display: "Infrastruktur"
+    info: "Energie und Infrastruktur sichern Grundversorgung und fördern Entwicklung. Vorteile: Versorgungssicherheit, Nachhaltigkeit, Lebensqualität. Emotionale Faktoren: Vertrauen, Zufriedenheit, Hoffnung."
+    images: "Ingenieure bei der Arbeit mit Stromnetzen, im Brückenbau, in Wasserkraftwerken. Realistische Situationen. Keine Utopie. Keine Symbole."
+
+  qualität:
+    display: "Qualität"
+    info: "Qualität und Effizienz sichern optimale Ergebnisse und Zufriedenheit. Vorteile: Prozessoptimierung, Kostensenkung, Innovation. Emotionale Faktoren: Stolz, Zufriedenheit, Vertrauen."
+    images: "Ingenieure bei der Arbeit in Produktionslinien oder bei Qualitätskontrollen. Realistische Situationen. Keine Utopie. Keine Symbole."

@@ -1,0 +1,11 @@
+idea: ""
+topic: "lifestyle"
+lora: ""
+ratio: "3:2"
+prompt: "Advertising photography at daytime. Subject: a family enjoying a cozy afternoon in a modern, minimalist living room. Environment: a tastefully decorated private space with large windows allowing natural light to flood in, featuring elegant furniture, soft textiles, and subtle decor elements. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, high detail level, soft subtle textures, professional and confident visual style. Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-schnell"
+timestamp: 2024-11-29 09:01:14
+file_name: "2024-11-29_09-01-14_lifestyle.jpg"
+image_size_kb: 115.98
+width: 1216
+height: 832

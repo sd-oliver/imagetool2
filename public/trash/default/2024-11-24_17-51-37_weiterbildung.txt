@@ -1,0 +1,6 @@
+prompt: "documentary photography: adults engaged in professional workshops and online courses. Environment: modern training facilities with a focus on digital learning tools and interactive elements. Style: neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
+idea: ""
+topic: weiterbildung
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

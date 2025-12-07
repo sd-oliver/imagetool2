@@ -1,0 +1,11 @@
+idea: ""
+topic: "indoor"
+lora: ""
+ratio: "3:2"
+prompt: "Advertising photography at daytime. Subject: a young family of four, casually dressed, interacting joyfully in a modern living room. Environment: a spacious, elegantly furnished German living room in 2024, featuring minimalistic design elements, soft neutral colors, large windows allowing natural light, and a mix of contemporary and classic decor pieces. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, high detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents in Blue (RGB 0, 123, 192). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-29 11:05:32
+file_name: "2024-11-29_11-05-32_indoor.jpg"
+image_size_kb: 304.52
+width: 2496
+height: 1664

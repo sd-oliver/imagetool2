@@ -1,0 +1,11 @@
+idea: ""
+topic: "neutral"
+lora: ""
+ratio: "1:1"
+prompt: "Illustration in flat design. Subject: a teacher standing at a blackboard, holding a piece of chalk, writing an equation. Environment: a classroom setting with a large blackboard in the background, simple wooden desk, and a few books neatly stacked. Composition: asymmetrical arrangement, minimalist style, no unnecessary details. Perspective: flat perspective, front view, no depth. Lines and Shapes: thin lines, sharp edges, precise geometric forms. Textures and Patterns: smooth surfaces, uniform textures, no patterns. Level of Detail: minimalistic elements, reduced details. Focus: central focus, clear subject emphasis, no background distraction. Light & Shadow: no shadows, even lighting, flat appearance, consistent light, no highlights. Color Palette: low saturation, primary color Orange rgb(250 125 0), color accents. Background: flat color, simple, non-distracting. Technical Details: flat design, no textures, no effects, high clarity, vector style, scalable, crisp edges, no gradients. Theme worlds: education. Emotional Tone: neutral, professional, clear, straightforward, focused."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 09:33:03
+file_name: "2024-11-30_09-33-03_neutral.jpg"
+image_size_kb: 206.09
+width: 2048
+height: 2048

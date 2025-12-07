@@ -1,0 +1,35 @@
+<PROMPT>
+    <AUFGABE>
+        Generiere einen Prompt zur Generierung eines Fotos oder einer Grafik auf Basis eines Prompt-Templates.
+    </AUFGABE>
+
+    <TEMPLATE>
+        {TEMPLATE}
+    </TEMPLATE>
+
+    <VORGABEN>
+        <MOTIVVORGABE>{IDEA}</MOTIVVORGABE>
+        <BILDWELT>{IMAGES}</BILDWELT>
+        <INHALTLICHER-KONTEXT>
+            {CONTEXT}
+        </INHALTLICHER-KONTEXT>
+    </VORGABEN>
+
+    <ANWEISUNGEN>
+        - Denke Dich zuerst in die gewünschte visuelle Sprache (aus dem Template), die Bildwelt und den inhaltlichen Kontext ein.
+        - Entwickle eine Bildidee, die konform ist mit den Vorgaben des Templates.
+        - Priorisiere (wenn vorhanden) die Motivvorgabe.
+        - Vermeide Klischees und offensichtliche Lösungen.
+        - Richte den Detailgrad an den stilistischen Vorgaben des Templates aus.
+        - Beschreibe das Hauptmotiv (subject) und das Umfeld (environment) detailliert in Stichworten.
+        - Halte Dich exakt an den Aufbau des Templates.
+     </ANWEISUNGEN>
+
+     <AUSGABE>
+        - Formuliere auf Englisch.
+        - Ersetze {SUBJECT} und {ENVIRONMENT} im Template.
+        - Achte darauf, die Beschreibungen für "Subject" und "Environment" korrekt zugeordnet sind.
+        - Entferne alle redundanten Angaben, bevor Du den Prompt ausgibst.
+        - Gebe als unformatierten Text ohne Code-Blöcke aus.
+     </AUSGABE>
+</PROMPT>

@@ -1,0 +1,6 @@
+prompt: "Business night photography: A dynamic marketing team engaged in a creative brainstorming session. Environment: nighttime setting with soft ambient lighting. A modern office space with large glass windows overlooking a city skyline, illuminated by distant city lights. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, color accents in Orange (RGB 250, 125, 0), smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
+idea: ""
+topic: marketing
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

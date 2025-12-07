@@ -1,0 +1,6 @@
+prompt: "Business night photography: futuristic skyscraper, solar panels, eco-friendly materials, minimalistic design. Environment: nighttime setting with soft ambient lighting. Tokyo skyline, sunset backdrop, lush green rooftop gardens, integrated urban nature, reflective glass surfaces. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, color accents in Red and Blue, smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
+idea: "Tokyo"
+topic: moderne_architektur
+lora: 
+ratio: "16:9"
+model: flux-schnell

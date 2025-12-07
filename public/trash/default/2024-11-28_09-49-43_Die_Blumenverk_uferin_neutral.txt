@@ -1,0 +1,11 @@
+idea: "Die Blumenverkäuferin"
+topic: "neutral"
+lora: ""
+ratio: "2:3"
+prompt: "business photography. Subject: A flower seller, a middle-aged woman with a warm smile, surrounded by an array of vibrant flowers. Environment: A quaint open-air market stall, with wooden crates and vintage-style vases displaying an assortment of colorful blooms. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, golden sunlight as the light source, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents: Orange (RGB 250, 125, 0) and Turquoise rgb(0 115 103). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-28 09:49:43
+file_name: "2024-11-28_09-49-43_Die_Blumenverk_uferin_neutral.jpg"
+image_size_kb: 289.65
+width: 1664
+height: 2496

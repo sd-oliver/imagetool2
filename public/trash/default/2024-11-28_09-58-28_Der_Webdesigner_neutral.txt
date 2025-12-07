@@ -1,0 +1,11 @@
+idea: "Der Webdesigner"
+topic: "neutral"
+lora: ""
+ratio: "2:3"
+prompt: "Black-and-white frontal full-body portrait. Subject: A web designer, characterized by a thoughtful expression, wearing casual but stylish attire, holding a sketchbook and a pen. Environment: A minimalist and modern workspace, featuring a sleek desk with a laptop, some design mockups pinned on a wall, a couple of indoor plants, and soft natural light streaming through a large window. Composition: Central focus, eye-level perspective, flat depth of field, sharp focus on the face, straight horizon, Person looks into the camera. Visual Style: Documentary and factual, authentic, subtle lighting transitions, neutral mood, emphasis on individuality. Color Palette: Monochrome, black, white, and gray tones. Details and Functionality: Sharp textures, high detail level, natural materials, no distortion, timeless appearance."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-28 09:58:28
+file_name: "2024-11-28_09-58-28_Der_Webdesigner_neutral.jpg"
+image_size_kb: 328.68
+width: 1664
+height: 2496

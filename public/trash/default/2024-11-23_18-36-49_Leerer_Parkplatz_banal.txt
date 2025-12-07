@@ -1,0 +1,6 @@
+prompt: "documentary photography: Solitary parking spot, vibrant paint lines, fallen autumn leaves. Environment: Early morning light, misty atmosphere, empty urban parking lot, reflections on wet pavement. Style: neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, extremly desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
+idea: "Leerer Parkplatz"
+topic: banal
+lora: 
+ratio: "16:9"
+model: flux-1.1-pro-ultra

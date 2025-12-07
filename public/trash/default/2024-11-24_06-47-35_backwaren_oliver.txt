@@ -1,0 +1,34 @@
+prompt: "Flat Design Graphic:
+**Subject:**
+OLIVER, male, 50 years old, bald head, glasses, no other people, Professional baker, joyful expression, holding freshly baked bread
+
+**Environment:**
+Modern bakery, rustic elements, warm lighting, shelves with diverse baked goods
+
+**Style:**
+- Minimalist composition
+- Flat perspective
+- Clear sharp lines
+- Asymmetrical arrangement
+- Geometric and flat shapes
+- Static and calm aesthetic
+- Modern and clear design
+- Emphasis on simplicity and functionality
+- Suitable for a business environment
+
+**Colors:**
+- Primary: Orange (RGB 250, 125, 0), Gray, Black
+- Background: White
+- Balanced flat colors
+
+**Details:**
+- Effective use of negative space
+- Thin, sharp lines
+- Smooth surfaces
+- No textures or patterns
+"
+idea: ""
+topic: backwaren
+lora: oliver
+ratio: "3:2"
+model: flux-1.1-pro-ultra

@@ -1,0 +1,11 @@
+idea: "Kleinkind, wütend"
+topic: "neutral"
+lora: ""
+ratio: "1:1"
+prompt: "Close-up portrait photo. Subject: a small child with an intense, angry expression, tousled hair, wearing a bright orange shirt, capturing the raw emotion of frustration. Environment: a minimalist modern room with a soft, neutral color scheme to contrast the vibrant subject, featuring subtle, blurred background elements like a plush toy and a cozy chair to add context without distraction. Composition: symmetrical, centered. Perspective: close-up, eye level. Lines and Shapes: no perspective distortions, natural proportions. Textures and Patterns: hyperrealistic texture, high detail. Level of Detail: hyperrealistic, high detail. Dynamics: dynamic lighting, vibrant atmosphere. Focus: bokeh, foreground blur, sharp subject. Light & Shadow: studio light, light effects, backlight, dramatic lighting, lens flare. Color Palette: high color saturation, primary color orange rgb(250 87 5). Technical Details: sharp contrasts, high key, hyperrealistic detail, eye-level perspective. Theme worlds: advertising, fashion, modern. Emotional Tone: dynamic, vibrant."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 19:28:28
+file_name: "2024-11-30_19-28-28_Kleinkind_w_tend_neutral.jpg"
+image_size_kb: 263.45
+width: 2048
+height: 2048

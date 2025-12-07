@@ -1,0 +1,11 @@
+idea: ""
+topic: "moderne_architektur"
+lora: "oliver"
+ratio: "3:2"
+prompt: "Black-and-white frontal full-body portrait. OLIVER, male, 50 years old, bald head, glasses, no other people, modern architectural integration. Environment: sleek modern buildings, large glass surfaces, innovative designs, urban setting, harmonious blend with nature, focus on sustainability, energy-efficient structures, new materials, aesthetic minimalism, natural surroundings. Composition: Central focus, eye-level perspective, flat depth of field, sharp focus on the face, straight horizon, Person looks into the camera. Visual Style: Documentary and factual, authentic, subtle lighting transitions, neutral mood, emphasis on individuality. Color Palette: Monochrome, black, white, and gray tones. Details and Functionality: Sharp textures, high detail level, natural materials, no distortion, timeless appearance. Ensure the depiction of the subject XXXXXXX_XX is very precise."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-29 12:00:32
+file_name: "2024-11-29_12-00-32_moderne_architektur_oliver.jpg"
+image_size_kb: 261.21
+width: 1440
+height: 960

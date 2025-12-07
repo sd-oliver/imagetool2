@@ -1,0 +1,6 @@
+prompt: "documentary photography: floating pastries, diverse shapes, whimsical arrangement, mid-air. Environment: modern bakery, glass walls, natural light, customers watching in awe, urban setting. Style: neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, extremly desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
+idea: ""
+topic: backwaren
+lora: 
+ratio: "3:2"
+model: flux-1.1-pro-ultra

@@ -1,0 +1,6 @@
+prompt: "Black-and-white documentary photography. Subject: OLIVER, male, 50 years old, bald head, glasses, no other people, working with advanced AI technology, interacting with a holographic interface, thoughtful expression, high detail, structural focus, symmetrical, distance view. Environment: High-tech laboratory, sleek surfaces, digital screens, minimalistic furniture, no foreground, functional, minimal distraction, grey sky visible through large windows, no sun. Composition: Symmetrical, straight lines, no distortion, shift lens perspective, horizon in lower quarter. Visual Style: Minimalistic, documentary, analytical, neutral lighting, soft shadows, high detail on materials. Color Palette: Black, White, low contrast, no RGB for black and white. Background: Industrial landscape visible through windows, functional, unobtrusive. Details and Functionality: Emphasis on technological elements, digital displays, holographic interfaces, static composition, objective documentation, passive and straightforward, no people."
+idea: ""
+topic: genai
+lora: oliver
+ratio: "1:1"
+model: flux-1.1-pro-ultra

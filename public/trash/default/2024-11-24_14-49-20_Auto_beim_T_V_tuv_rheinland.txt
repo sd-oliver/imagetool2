@@ -1,0 +1,7 @@
+prompt: "Flat Design Graphic. Subject: mechanic, inspecting car, with digital tablet, smiling. Environment: modern workshop, TÜV Rheinland branding, colleagues discussing, advanced diagnostic equipment, warm lighting. Composition: Minimalist layout with effective use of negative space, Flat perspective, clear structure, Asymmetrical arrangement with geometric shapes. Visual Style: Sharp, thin lines, Smooth surfaces (no textures or patterns), Static and balanced design, Modern and professional aesthetic. Color Palette: Only Orange (RGB 250, 125, 0), Gray, Black, No gradients. Background: White. Details and Functionality: Emphasis on simplicity and clarity, Design optimized for business contexts, Focus on functionality over ornamentation.
+"
+idea: "Auto beim TÜV"
+topic: tuv_rheinland
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

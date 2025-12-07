@@ -1,0 +1,6 @@
+prompt: "Illustration in flat design. Subject: A diverse group of marketing professionals collaboratively brainstorming ideas around a large table. Environment: A modern office space with digital screens displaying various marketing metrics and creative visuals. Composition: Minimalist layout with effective use of negative space, Flat perspective, clear structure, Asymmetrical arrangement with geometric shapes. Visual Style: Sharp, thin lines, Smooth surfaces (no textures or patterns), Static and balanced design, Modern and professional aesthetic. Color Palette: Only Orange (RGB 250, 125, 0), Gray, Black, No gradients. Background: White. Details and Functionality: Emphasis on simplicity and clarity, Design optimized for business contexts, Focus on functionality over ornamentation."
+idea: "Zielgruppe"
+topic: marketing
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

@@ -1,0 +1,6 @@
+prompt: "documentary photography: an empty urban parking lot in a residential neighborhood. Environment: surrounded by mid-20th century apartment buildings, faded asphalt with faint parking lines, sparse greenery peeking through cracks, a few scattered leaves, distant background of a quiet street with parked cars, no people or movement, early morning atmosphere. Style: from distance, neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, symmetrical composition, no distortion, realistic textures, subdued contrast, desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
+idea: ""
+topic: banal
+lora: 
+ratio: "16:9"
+model: flux-1.1-pro-ultra

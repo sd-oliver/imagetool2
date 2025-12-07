@@ -1,0 +1,11 @@
+idea: "Der Webdesigner"
+topic: "neutral"
+lora: "oliver"
+ratio: "2:3"
+prompt: "Black-and-white frontal full-body portrait. OLIVER, male, 50 years old, bald head, glasses, no other people, a thoughtful web designer in a moment of creative contemplation, surrounded by digital tools. Environment: Modern workspace with a sleek desk, a high-resolution monitor displaying a complex web layout, a minimalist office chair, books on design, and a tablet with a stylus. Composition: Central focus, eye-level perspective, flat depth of field, sharp focus on the face, straight horizon, Person looks into the camera. Visual Style: Documentary and factual, authentic, subtle lighting transitions, neutral mood, emphasis on individuality. Color Palette: Monochrome, black, white, and gray tones. Details and Functionality: Sharp textures, high detail level, natural materials, no distortion, timeless appearance."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-28 09:59:17
+file_name: "2024-11-28_09-59-17_Der_Webdesigner_neutral_oliver.jpg"
+image_size_kb: 108.58
+width: 832
+height: 1216

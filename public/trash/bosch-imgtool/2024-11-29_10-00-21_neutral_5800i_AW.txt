@@ -1,0 +1,11 @@
+idea: ""
+topic: "neutral"
+lora: "5800i AW"
+ratio: "1:1"
+prompt: "Advertising night photography: 5800I_AW (heat pump, height 1.1 m, width 1.3 m, depth 0.5 m), mounted on a thin concrete base. Positioned close to the outside wall of a house, illuminated by a gentle spotlight that highlights its sleek design. Environment: nighttime setting with soft ambient lighting, a serene suburban garden with neatly trimmed hedges and a small water feature reflecting the soft moonlight, a light mist adding a touch of mystery, distant city lights faintly visible in the background. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-29 10:00:21
+file_name: "2024-11-29_10-00-21_neutral_5800i_AW.jpg"
+image_size_kb: 492.69
+width: 1440
+height: 1440

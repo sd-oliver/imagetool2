@@ -1,0 +1,6 @@
+prompt: "documentary photography: abandoned bicycle, overgrown vines, urban decay, rusted metal. Environment: nighttime setting with soft ambient lighting. empty urban street, cracked pavement, graffiti-covered walls, late afternoon sunlight, quiet atmosphere. Style: neutral, soft natural light, even lighting, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, desaturated colors, close to black and white, fine surface textures, realistic materials, calm and objective atmosphere, everyday clothing, no logos or distinctive features, static and passive composition, precise geometry, subtle shadows, smooth transitions, clear structured urban landscape, no emotional emphasis, direct and precise visual language, subtle reality details highlighted, natural and unobtrusive color associations, realistic portrayal of ordinary scenes."
+idea: "Vorort in Deutschland, 2024"
+topic: banal
+lora: 
+ratio: "16:9"
+model: flux-1.1-pro-ultra

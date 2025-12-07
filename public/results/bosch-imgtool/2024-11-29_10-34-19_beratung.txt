@@ -1,0 +1,11 @@
+idea: ""
+topic: "beratung"
+lora: ""
+ratio: "3:2"
+prompt: "Advertising night photography: a professional consultant, appearing serious, professional, and friendly, aged between 25-40, wearing black pants and a short-sleeved black shirt with a Bosch logo, engaging in an intense consultation with an individual or a family. Environment: a large, high-end, modern, and minimally furnished private room, equipped with digital devices. The setting is Germany in the year 2024, conveying a joyful and relaxed atmosphere. Style: asymmetrical composition with subject focus, shot at eye level, nighttime setting with soft ambient lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-29 10:34:19
+file_name: "2024-11-29_10-34-19_beratung.jpg"
+image_size_kb: 203.68
+width: 2496
+height: 1664

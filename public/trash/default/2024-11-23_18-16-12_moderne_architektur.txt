@@ -1,0 +1,6 @@
+prompt: "business photography. Subject: Futuristic skyscraper, solar panels, green rooftop garden. Environment: City skyline at dusk, reflective glass surfaces, nature seamlessly integrated, ambient city lights. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft warm lighting as the light source, high-key lighting, gentle shadows, subtle lens flare for natural lighting effects, medium to high detail level, smooth textures, professional and confident visual style. Low saturation with color accents in calm blue and green tones. Smooth color transitions, balanced and structured composition, understated confidence and professionalism, clear and direct visual language, soft interplay of light and shadow, welcoming and reliable atmosphere."
+idea: ""
+topic: moderne_architektur
+lora: 
+ratio: "16:9"
+model: flux-1.1-pro-ultra

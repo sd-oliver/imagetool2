@@ -1,0 +1,11 @@
+idea: "Landwirt"
+topic: "neutral"
+lora: ""
+ratio: "1:1"
+prompt: "Black-and-white frontal full-body portrait. Subject: Farmer, wearing traditional work attire with visible wear and tear, facial features weathered by years of labor, hands showing the marks of daily work. Environment: A rustic barn interior, surrounded by farming tools and hay bales, soft natural light filtering through wooden slats. Composition: Central focus, Formal composition, Minimal distractions. Perspective: Eye-level angle, Natural perspective, No distortion. Lines and Shapes: Clean lines, Balanced shapes, Symmetrical alignment. Textures and Patterns: Sharp textures, Natural materials, Timeless surfaces. Level of Detail: High detail, Emphasized character traits. Dynamic: Static composition, Calm presence. Focus: Sharp facial focus, Central figure clarity, No blurring. Light & Shadow: Natural or soft studio light, Moderate intensity, Soft transitions, Gentle shadows. Color Palette: Black, White, Gray, Smooth gradients. Technical Details: Sharp depth of field, No distortion, Clear visibility, Medium contrast, No film grain. Theme worlds: Social documentation, Human identity, Professional diversity. Emotional Tone: Neutral presentation, Honest depiction, Serious atmosphere, Authentic representation, Unembellished imagery."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 09:50:31
+file_name: "2024-11-30_09-50-30_Landwirt_neutral.jpg"
+image_size_kb: 434.95
+width: 2048
+height: 2048

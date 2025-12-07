@@ -1,0 +1,6 @@
+prompt: "Black-and-white frontal full-body portrait. MIRJA_KL, female, 40 years old, no other people, thoughtful expression, confident posture, holding a digital tablet. Environment: Modern office space with minimalist design, large windows allowing natural light, sleek furniture, marketing posters on the walls, open-plan layout, hint of a brainstorming session in the background. Composition: Central focus, eye-level perspective, flat depth of field, sharp focus on the face, straight horizon, Person looks into the camera. Visual Style: Documentary and factual, authentic, subtle lighting transitions, neutral mood, emphasis on individuality. Color Palette: Monochrome, black, white, and gray tones. Details and Functionality: Sharp textures, high detail level, natural materials, no distortion, timeless appearance."
+idea: ""
+topic: marketing
+lora: mirja
+ratio: "2:3"
+model: flux-1.1-pro-ultra

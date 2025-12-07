@@ -1,0 +1,11 @@
+idea: ""
+topic: "neutral"
+lora: ""
+ratio: "1:1"
+prompt: "Close-up portrait photo. Subject: a young, fashionable woman with short, vibrant orange hair, wearing avant-garde fashion accessories. Environment: a modern urban rooftop at sunset with a view of a city skyline, featuring architectural elements like glass and steel. Composition: symmetrical, centered. Perspective: close-up, eye level. Lines and Shapes: no perspective distortions, natural proportions. Textures and Patterns: hyperrealistic texture, high detail. Level of Detail: hyperrealistic, high detail. Dynamics: dynamic lighting, vibrant atmosphere. Focus: bokeh, foreground blur, sharp subject. Light & Shadow: studio light, light effects, backlight, dramatic lighting, lens flare. Color Palette: high color saturation, primary color orange rgb(250 87 5). Technical Details: sharp contrasts, high key, hyperrealistic detail, eye-level perspective. Theme worlds: advertising, fashion, modern. Emotional Tone: dynamic, vibrant."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 20:31:46
+file_name: "2024-11-30_20-31-46_neutral.jpg"
+image_size_kb: 269.18
+width: 2048
+height: 2048

@@ -1,0 +1,11 @@
+idea: ""
+topic: "waermepumpen"
+lora: "5800i AW"
+ratio: "1:1"
+prompt: "Illustration in flat design. Subject: 5800I_AW, heat pump, on a modern architecture house wall, height 1.1 m, width 1.35 m, depth 0.54 m, mounted on the floor or on a thin concrete base, sleek modern design, positioned centrally, defined with sharp edges, minimal details. Environment: well-maintained garden with blooming flower beds, privacy ensured by hedges or fences, a welcoming and serene atmosphere, positioned next to a modern house facade made of high-quality materials like brick, wood, or plaster, space for leisure and family activities, clear skies indicating a pleasant day, featuring a structured layout with a clean and professional setting. Composition: Minimalist layout with effective use of negative space, Flat perspective, clear structure, Max 3 geometric shapes, asymmetrically arranged. Visual Style: Sharp, thin lines, Smooth surfaces (no textures or patterns), Static and balanced design, Modern and professional aesthetic, designed for clarity and functionality. Color Palette: Dominant Blue (RGB 0, 123, 192), supporting Gray and Black, applied with strong contrast, No gradients. Background: White. Details and Functionality: Optimized for business presentations, focus on simplicity and clarity, designed for a professional audience, dynamic yet functional aesthetic."
+model: "flux-dev"
+timestamp: 2024-11-29 05:11:04
+file_name: "2024-11-29_05-11-04_waermepumpen_5800i_AW.jpg"
+image_size_kb: 195.36
+width: 1024
+height: 1024

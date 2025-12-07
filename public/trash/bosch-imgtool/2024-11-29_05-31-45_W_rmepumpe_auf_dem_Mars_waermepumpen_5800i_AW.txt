@@ -1,0 +1,11 @@
+idea: "Wärmepumpe auf dem Mars"
+topic: "waermepumpen"
+lora: "5800i AW"
+ratio: "1:1"
+prompt: "Professional product photography. 5800I_AW, heat pump, on a modern architecture house wall, height 1.1 m, width 1.35 m, depth 0.54 m, mounted on the floor or on a thin concrete base, futuristic heat pump design with metallic finish, subtle integration into the house facade, visible advanced technology features. Environment: Mars landscape with red soil and rocky terrain, futuristic modern house with large glass panels, subtle signs of human habitation, a small garden with adapted Martian plants, distant view of Mars' surface features like Olympus Mons or Valles Marineris. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-dev"
+timestamp: 2024-11-29 05:31:45
+file_name: "2024-11-29_05-31-45_W_rmepumpe_auf_dem_Mars_waermepumpen_5800i_AW.jpg"
+image_size_kb: 319.86
+width: 1024
+height: 1024

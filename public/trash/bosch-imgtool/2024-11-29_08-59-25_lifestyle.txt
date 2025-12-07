@@ -1,0 +1,11 @@
+idea: ""
+topic: "lifestyle"
+lora: ""
+ratio: "3:2"
+prompt: "business photography. Subject: a professional individual in a modern living room setting. Environment: a tastefully designed living room with minimalist decor, featuring a comfortable sofa, a sleek coffee table with a few books and a plant, and large windows allowing natural light to flood in. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, high detail level, soft subtle textures, professional and confident visual style. Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-schnell"
+timestamp: 2024-11-29 08:59:25
+file_name: "2024-11-29_08-59-25_lifestyle.jpg"
+image_size_kb: 81.16
+width: 1216
+height: 832

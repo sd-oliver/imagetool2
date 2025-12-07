@@ -1,0 +1,11 @@
+idea: "Student"
+topic: "neutral"
+lora: ""
+ratio: "1:1"
+prompt: "Close-up portrait photo. Subject: a focused university student with an expression of determination, wearing modern, stylish glasses, and casual academic attire. Environment: a contemporary library setting with sleek bookshelves and a soft, ambient glow from modern lighting fixtures. Composition: symmetrical, centered. Perspective: close-up, eye level. Lines and Shapes: no perspective distortions, natural proportions. Textures and Patterns: hyperrealistic texture, high detail. Level of Detail: hyperrealistic, high detail. Dynamics: dynamic lighting, vibrant atmosphere. Focus: bokeh, foreground blur, sharp subject. Light & Shadow: studio light, light effects, backlight, dramatic lighting, lens flare. Color Palette: high color saturation, primary color orange rgb(250 87 5). Technical Details: sharp contrasts, high key, hyperrealistic detail, eye-level perspective. Theme worlds: advertising, fashion, modern. Emotional Tone: dynamic, vibrant."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 19:27:07
+file_name: "2024-11-30_19-27-07_Student_neutral.jpg"
+image_size_kb: 333.61
+width: 2048
+height: 2048

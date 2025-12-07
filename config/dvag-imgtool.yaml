@@ -1,0 +1,15 @@
+name: "DVAG imgTool"
+headline: "Visuelle Konsistenz mit GenAI"
+headline_login: "Willkommen neue Bilderwelt!"
+subline: "Der Corporate Image Generator der DVAG."
+model: "flux-dev"
+auth_user: "dvag" # Password -> .env
+ratios:
+  - display: "Standard"
+    key: "3:2"
+  - display: "Hochformat"
+    key: "2:3"
+  - display: "Quadrat"
+    key: "1:1"
+  - display: "Panorama"
+    key: "16:9"

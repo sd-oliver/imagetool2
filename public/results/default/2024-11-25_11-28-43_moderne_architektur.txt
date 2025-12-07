@@ -1,0 +1,6 @@
+prompt: "Business night photography: modern skyscraper with sleek lines and large glass facades. Environment: nighttime setting with soft ambient lighting. A cityscape featuring modern architecture harmoniously integrated into nature, with surrounding lush greenery and a calm river reflecting the city lights. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, color accents in Orange (RGB 250, 125, 0) and Turquoise rgb(0 115 103), smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
+idea: ""
+topic: moderne_architektur
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

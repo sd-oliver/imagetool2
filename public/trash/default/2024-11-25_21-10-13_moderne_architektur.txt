@@ -1,0 +1,6 @@
+prompt: "Black-and-white documentary photography. Subject: Modern skyscraper with sleek lines, expansive glass facades, and innovative design, high detail, structural focus, symmetrical, distance view. Environment: Urban landscape with modern architecture harmoniously integrated into nature, no foreground, functional, minimal distraction, grey sky, no sun. Composition: Symmetrical, straight lines, no distortion, shift lens perspective, horizon in lower quarter. Visual Style: Minimalistic, documentary, analytical, neutral lighting, soft shadows, high detail on materials. Color Palette: Black, White, low contrast, no RGB for black and white. Background: Industrial landscape, functional, unobtrusive. Details and Functionality: Emphasis on architectural details, concrete texture, steel beams, brickwork, static composition, objective documentation, passive and straightforward, no people."
+idea: ""
+topic: moderne_architektur
+lora: 
+ratio: "1:1"
+model: flux-schnell

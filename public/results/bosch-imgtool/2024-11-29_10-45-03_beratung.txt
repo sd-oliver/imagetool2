@@ -1,0 +1,11 @@
+idea: ""
+topic: "beratung"
+lora: ""
+ratio: "3:2"
+prompt: "Advertising photography at daytime. Subject: a professional and approachable consultant, aged 25-40, wearing black pants and a short-sleeved black shirt with the Bosch logo, engaged in an intense consultation with an individual or family. Environment: a spacious, high-quality, modern, and minimalist private room with digital devices, located in Germany in the year 2024. The atmosphere is joyful and relaxed. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, high detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents in Blue (RGB 0, 123, 192). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-29 10:45:03
+file_name: "2024-11-29_10-45-03_beratung.jpg"
+image_size_kb: 265
+width: 2496
+height: 1664

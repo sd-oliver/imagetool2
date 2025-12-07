@@ -1,0 +1,11 @@
+loras:
+  oliver:
+    display: "Schwarz"
+    trigger: "OLIVER"
+    additional: "male, 50 years old, bald head, glasses, no other people"
+    version: "9540629ca26d80950f0dc9c84bc7cccaeb8b372d9a962ac31d61bf78285a624d"
+  mirja:
+    display: "Lundehn"
+    trigger: "MIRJA_KL"
+    additional: "female, 40 years old, no other people"
+    version: "82a63a8f9b5ac01bca082ec4e369afb20794879acac6bf18118f918baeceda80"

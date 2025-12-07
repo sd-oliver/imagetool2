@@ -1,0 +1,6 @@
+prompt: "documentary photography: Artisan bread, diverse pastries, joyful people, sharing moments. Environment: Rustic bakery, warm sunlight, vintage decor, wooden tables, fresh aroma, lively atmosphere. Style: neutral, soft natural light, even lighting, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, extremly desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry, subtle shadows, smooth transition."
+idea: ""
+topic: backwaren
+lora: 
+ratio: "16:9"
+model: flux-1.1-pro-ultra

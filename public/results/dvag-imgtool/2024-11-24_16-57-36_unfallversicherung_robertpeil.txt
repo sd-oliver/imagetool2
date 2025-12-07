@@ -1,0 +1,6 @@
+prompt: "Business night photography: ROBERTPEIL, male, 45 years old, no other people, engaged in a thoughtful moment while reviewing insurance documents, symbolizing the importance of personal protection. Environment: nighttime setting with soft ambient lighting. The scene is set in a modern office with a view of a city skyline, suggesting the global reach and 24/7 protection offered by private accident insurance. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, color accents in Red and Blue, smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
+idea: ""
+topic: unfallversicherung
+lora: robertpeil
+ratio: "1:1"
+model: flux-dev

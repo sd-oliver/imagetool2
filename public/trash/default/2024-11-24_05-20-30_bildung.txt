@@ -1,0 +1,6 @@
+prompt: "flat design graphic: Diverse students, futuristic holographic books, interactive learning. Environment: Modern classroom, augmented reality technology, collaborative learning space, vibrant atmosphere, digital screens. Style: minimalist composition, flat perspective, clear sharp lines, effective use of negative space, primary color accent: Blue rgb(0 96 134), secondary color accent: Turquoise rgb(91 173 178), low-saturation colors, geometric and flat shapes, thin sharp lines, asymmetrical arrangement, no textures or patterns, smooth surfaces, static and calm, modern and clear aesthetic, balanced flat colors, emphasis on simplicity and functionality in a business environment."
+idea: ""
+topic: bildung
+lora: 
+ratio: "3:2"
+model: flux-1.1-pro-ultra

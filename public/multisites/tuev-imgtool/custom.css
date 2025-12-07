@@ -1,0 +1,70 @@
+/* data-theme="light" */
+[data-theme="light"],
+:root:not([data-theme="dark"]) {
+    --pico-text-selection-color: rgba(244, 93, 44, 0.25);
+    --pico-primary: #0071b9;
+    --pico-primary-background: #0071b9;
+    --pico-primary-underline: #0071b9;
+    --pico-primary-hover: #005a8c;
+    --pico-primary-hover-background: #005a8c;
+    --pico-primary-focus: rgba(25, 25, 25, 0.1);
+    --pico-primary-inverse: #ffffff;
+
+    body,
+    html {
+        background: url("/multisites/tuev-imgtool/bg.jpg") no-repeat center
+            center fixed;
+        background-size: cover;
+    }
+
+    #image {
+        border: 20px solid white;
+    }
+}
+
+/* data-theme="dark" */
+
+[data-theme="dark"] {
+    --pico-text-selection-color: rgba(255, 255, 255, 0.1);
+    --pico-primary: #0071b9;
+    --pico-primary-background: #0071b9;
+    --pico-primary-underline: #0071b9;
+    --pico-primary-hover: #005a8c;
+    --pico-primary-hover-background: #005a8c;
+    --pico-primary-focus: rgba(200, 200, 200, 0.1);
+    --pico-primary-inverse: #000000;
+
+    body,
+    html {
+        background: url("/multisites/tuev-imgtool/bg_dark.jpg") no-repeat center
+            center fixed;
+        background-size: cover;
+    }
+
+    #image {
+        border: 20px solid black;
+    }
+}
+
+:root {
+    --pico-border-radius: 0.25rem;
+    --pico-typography-spacing-vertical: 1.5rem;
+    --pico-form-element-spacing-vertical: 0.5rem;
+    --pico-form-element-spacing-horizontal: 0.5rem;
+}
+
+body,
+html {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: "Roboto", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+}

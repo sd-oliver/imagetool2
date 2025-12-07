@@ -1,0 +1,11 @@
+idea: "Außenansichten von modernen Einfamilienhäusern mit montierter Wärmepumpe, gepflegter Garten, positive und geborgene Stimmung."
+topic: "neutral"
+lora: "5800i AW"
+ratio: "3:2"
+prompt: "Business night photography: 5800I_AW, heat pump, on a house wall, modern single-family house with sleek, contemporary architecture, large glass windows, and wooden paneling. Environment: nighttime setting with soft ambient lighting. Surrounded by a well-maintained garden with subtle landscape lighting, a stone pathway leading to the entrance, and a serene water feature. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, color accents in Orange (RGB 250, 125, 0) and Turquoise rgb(0 115 103), smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-28 22:55:16
+file_name: "2024-11-28_22-55-16_Au_enansichten_von_modernen_Einfamilienh_usern_mit_montierter_W_rmepumpe_gepflegter_Garten_positive_und_geborgene_Stimmung_neutral_5800i_AW.jpg"
+image_size_kb: 217.95
+width: 1216
+height: 832

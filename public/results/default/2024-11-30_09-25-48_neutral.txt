@@ -1,0 +1,11 @@
+idea: ""
+topic: "neutral"
+lora: ""
+ratio: "1:1"
+prompt: "Black-and-white landscape photography. Subject: an ancient, weathered oak tree standing solitary on a hillside. Environment: a vast, open valley with rolling hills and distant mountain ranges. Composition: symmetrical composition, rule of thirds, expansive landscapes. Perspective: low vantage point, wide-angle shot, high horizon. Lines and Shapes: minimal distortion, natural lines, clear forms. Textures and Patterns: sharp details, natural textures, rock and plant structures. Level of Detail: highly detailed, high resolution. Dynamic: static composition, serene scenes. Focus: depth throughout scene, foreground-background contrast, clarity across scene. Light & Shadow: natural sunlight, soft light, high contrast, dramatic shadows, early or late day. Color Palette: black, white, grayscale, rich gradations, smooth transitions. Background: not applicable. Technical Details: deep depth of field, minimal distortion, sharp focus, natural formations, low horizon emphasis. Theme worlds: national parks, mountains, valleys. Emotional Tone: sublimity, awe, tranquility, majestic nature, timeless beauty."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 09:25:48
+file_name: "2024-11-30_09-25-48_neutral.jpg"
+image_size_kb: 879.15
+width: 2048
+height: 2048

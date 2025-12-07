@@ -1,0 +1,11 @@
+idea: "Die Blumenverkäuferin"
+topic: "neutral"
+lora: ""
+ratio: "2:3"
+prompt: "business photography. Subject: a florist arranging a vibrant bouquet. Environment: a quaint flower shop with wooden shelves and an array of colorful flowers in the background. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, golden sunlight as the light source, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents: Orange (RGB 250, 125, 0) and Turquoise rgb(0 115 103). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-schnell"
+timestamp: 2024-11-28 09:48:52
+file_name: "2024-11-28_09-48-52_Die_Blumenverk_uferin_neutral.jpg"
+image_size_kb: 113.33
+width: 832
+height: 1216

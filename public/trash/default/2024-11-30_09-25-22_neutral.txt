@@ -1,0 +1,11 @@
+idea: ""
+topic: "neutral"
+lora: ""
+ratio: "3:2"
+prompt: "Black-and-white landscape photography. Subject: ancient oak tree with sprawling branches. Environment: mist-covered forest with dense undergrowth and scattered wildflowers. Composition: symmetrical composition, rule of thirds, expansive landscapes. Perspective: low vantage point, wide-angle shot, high horizon. Lines and Shapes: minimal distortion, natural lines, clear forms. Textures and Patterns: sharp details, natural textures, rock and plant structures. Level of Detail: highly detailed, high resolution. Dynamic: static composition, serene scenes. Focus: depth throughout scene, foreground-background contrast, clarity across scene. Light & Shadow: natural sunlight, soft light, high contrast, dramatic shadows, early or late day. Color Palette: black, white, grayscale, rich gradations, smooth transitions. Background: not applicable. Technical Details: deep depth of field, minimal distortion, sharp focus, natural formations, low horizon emphasis. Theme worlds: national parks, mountains, valleys. Emotional Tone: sublimity, awe, tranquility, majestic nature, timeless beauty."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 09:25:22
+file_name: "2024-11-30_09-25-22_neutral.jpg"
+image_size_kb: 1144.88
+width: 2496
+height: 1664

@@ -1,0 +1,6 @@
+prompt: "documentary photography: MIRJA_KL, female, 40 years old, no other people, standing thoughtfully in front of a row of plain, unadorned storefronts. Environment: a quiet, urban street with empty sidewalks and parked cars, capturing the mundane atmosphere of a typical weekday afternoon. Style: neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, extremely desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
+idea: ""
+topic: banal
+lora: mirja
+ratio: "1:1"
+model: flux-1.1-pro-ultra

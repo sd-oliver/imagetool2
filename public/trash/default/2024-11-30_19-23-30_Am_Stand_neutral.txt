@@ -1,0 +1,11 @@
+idea: "Am Stand"
+topic: "neutral"
+lora: ""
+ratio: "1:1"
+prompt: "Advertising portrait photo. Subject: a stylish vendor at a bustling market stand, showcasing an array of colorful fruits and artisanal goods. Environment: a vibrant open-air market with a mix of rustic wooden stalls and modern design elements, surrounded by a lively crowd and natural greenery. Composition: symmetrical, centered. Perspective: close-up, eye level, natural proportions. Lines and Shapes: no perspective distortions, natural proportions. Textures and Patterns: hyperrealistic texture, high detail. Level of Detail: hyperrealistic, high detail. Dynamics: dynamic lighting, vibrant atmosphere. Focus: bokeh, foreground blur, sharp subject. Light & Shadow: studio light, light effects, backlight, dramatic lighting, lens flare. Color Palette: high color saturation, primary color orange rgb(250 87 5). Technical Details: sharp contrasts, no perspective distortions, high key, hyperrealistic detail, eye-level perspective. Theme worlds: advertising, fashion, modern. Emotional Tone: dynamic, vibrant."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 19:23:30
+file_name: "2024-11-30_19-23-30_Am_Stand_neutral.jpg"
+image_size_kb: 551.32
+width: 2048
+height: 2048

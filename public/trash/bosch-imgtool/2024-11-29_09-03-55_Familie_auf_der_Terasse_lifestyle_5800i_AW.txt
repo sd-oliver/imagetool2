@@ -1,0 +1,11 @@
+idea: "Familie auf der Terasse"
+topic: "lifestyle"
+lora: "5800i AW"
+ratio: "3:2"
+prompt: "Advertising photography at daytime. Subject: 5800I_AW (heat pump, height 1.1 m, width 1.35 m, depth 0.54 m), on a modern architecture house wall, mounted on the floor or on a thin concrete base, surrounded by a family enjoying a sunny day on the terrace, children playing nearby, parents sitting comfortably, showcasing the heat pump's integration in everyday family life. Environment: modern terrace with minimalist furniture, lush greenery around, sunlight filtering through a pergola, creating a cozy and inviting outdoor space. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, high detail level, soft subtle textures, professional and confident visual style. Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-schnell"
+timestamp: 2024-11-29 09:03:55
+file_name: "2024-11-29_09-03-55_Familie_auf_der_Terasse_lifestyle_5800i_AW.jpg"
+image_size_kb: 434.42
+width: 1440
+height: 960

@@ -1,0 +1,6 @@
+prompt: "documentary photography: colorful graffiti wall, vintage bicycle, forgotten corner, urban street. Environment: quiet residential area, sunlit morning, vibrant street art, no pedestrians, subtle urban decay, peaceful. Style: neutral, soft natural light, even lighting, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, extremly desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry, subtle shadows, smooth transition."
+idea: "Vorort in Deutschland, 2024"
+topic: banal
+lora: 
+ratio: "16:9"
+model: flux-1.1-pro-ultra

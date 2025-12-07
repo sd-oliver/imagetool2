@@ -1,0 +1,6 @@
+prompt: "documentary photography: a deserted suburban parking lot in the early morning. Environment: a quiet, expansive asphalt surface with faded parking lines, surrounded by low brick buildings with peeling paint and empty shop windows. Sparse vegetation, such as overgrown weeds, can be seen along the edges. Style: from distance, neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, symmetrical composition, no distortion, realistic textures, subdued contrast, desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
+idea: ""
+topic: banal
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

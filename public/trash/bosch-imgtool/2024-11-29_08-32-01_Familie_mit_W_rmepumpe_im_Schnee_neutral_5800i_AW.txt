@@ -1,0 +1,11 @@
+idea: "Familie mit Wärmepumpe im Schnee"
+topic: "neutral"
+lora: "5800i AW"
+ratio: "3:2"
+prompt: "Business night photography: 5800I_AW, heat pump (height 1.1 m, width 1.35 m, depth 0.54 m), on a modern architecture house wall, mounted on the floor or on a thin concrete base, family gathered warmly dressed in winter clothing, standing around the heat pump, smiling and interacting with each other, with snow gently falling around them. Environment: nighttime setting with soft ambient lighting. Snow-covered landscape with a few scattered trees in the background, a cozy winter atmosphere, footprints in the snow leading to the house. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
+model: "flux-dev"
+timestamp: 2024-11-29 08:32:01
+file_name: "2024-11-29_08-32-01_Familie_mit_W_rmepumpe_im_Schnee_neutral_5800i_AW.jpg"
+image_size_kb: 375.55
+width: 1440
+height: 960

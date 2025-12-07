@@ -1,0 +1,6 @@
+prompt: "business photography. Subject: a diverse group of students engaged in a collaborative digital learning session. Environment: a modern classroom equipped with interactive whiteboards, tablets, and ergonomic seating, designed to facilitate a positive and innovative educational atmosphere. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, golden sunlight as the light source, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents: Orange (RGB 250, 125, 0). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+idea: ""
+topic: bildung
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

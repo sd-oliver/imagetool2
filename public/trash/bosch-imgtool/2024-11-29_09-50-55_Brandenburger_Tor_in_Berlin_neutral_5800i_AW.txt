@@ -1,0 +1,11 @@
+idea: "Brandenburger Tor in Berlin"
+topic: "neutral"
+lora: "5800i AW"
+ratio: "1:1"
+prompt: "Advertising photography at daytime. Subject: 5800I_AW (heat pump, height 1.1 m, width 1.3 m, depth 0.5 m), mounted on a thin concrete base, positioned close to the outside wall of a house, with a subtle reflection of the Brandenburg Gate in the polished surface of the heat pump, emphasizing its modern and sleek design. Environment: Urban residential area, with the iconic Brandenburg Gate visible in the background, surrounded by a mix of modern and historic architecture, lush greenery along the sidewalks, a clear blue sky with soft, scattered clouds, gentle breeze swaying the leaves, a sense of vibrant city life. Style: asymmetrical composition with subject focus, shot at eye level, high-key lighting, soft shadows, high detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents in Blue (RGB 0, 123, 192). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-29 09:50:55
+file_name: "2024-11-29_09-50-55_Brandenburger_Tor_in_Berlin_neutral_5800i_AW.jpg"
+image_size_kb: 694.79
+width: 1440
+height: 1440

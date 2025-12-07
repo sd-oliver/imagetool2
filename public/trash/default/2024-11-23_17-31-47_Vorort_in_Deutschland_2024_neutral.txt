@@ -1,0 +1,6 @@
+prompt: "documentary photography: Innovative electric car, futuristic design, sleek, eco-friendly. Environment: nighttime setting with soft ambient lighting. Urban German cityscape, 2024, bustling streets, modern architecture, sustainable technologies, green spaces. Style: neutral, soft natural light, even lighting, maximum depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, slightly desaturated colors, color palette: muted Greens rgb(85 107 47), Browns rgb(139 69 19), and Blues rgb(70 130 180), fine surface textures, realistic materials, calm and objective atmosphere, everyday clothing, no logos or distinctive features, static and passive composition, precise geometry, subtle shadows, smooth transitions, clear structured urban landscape, no emotional emphasis, direct and precise visual language, subtle reality details highlighted, natural and unobtrusive color associations, realistic portrayal of ordinary scenes."
+idea: "Vorort in Deutschland, 2024"
+topic: neutral
+lora: 
+ratio: "16:9"
+model: flux-schnell

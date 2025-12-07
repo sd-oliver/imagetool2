@@ -1,0 +1,11 @@
+idea: ""
+topic: "neutral"
+lora: "5800i AW"
+ratio: "3:2"
+prompt: "business photography. Subject: 5800I_AW, heat pump, on a house wall, mounted on the floor or on a thin concrete base, sleek design with smooth edges, subtle branding, integrated seamlessly with the wall architecture. Environment: modern suburban house, surrounded by a well-manicured garden, a few tall trees casting gentle shadows, a stone pathway leading to the entrance, vibrant flowerbeds with seasonal blooms, a clear blue sky with occasional fluffy clouds. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, golden sunlight as the light source, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents: Orange (RGB 250, 125, 0) and Turquoise rgb(0 115 103). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-28 22:58:25
+file_name: "2024-11-28_22-58-25_neutral_5800i_AW.jpg"
+image_size_kb: 283.88
+width: 1216
+height: 832

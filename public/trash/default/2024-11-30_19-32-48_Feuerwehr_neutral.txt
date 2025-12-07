@@ -1,0 +1,11 @@
+idea: "Feuerwehr"
+topic: "neutral"
+lora: ""
+ratio: "1:1"
+prompt: "Illustration in flat design. Subject: firefighter helmet and hose. Environment: urban setting with abstract buildings. Composition: asymmetrical arrangement, minimalist style, no unnecessary details. Perspective: flat perspective, front view, no depth. Lines and Shapes: thin lines, sharp edges, precise geometric forms. Textures and Patterns: smooth surfaces, uniform textures, no patterns. Level of Detail: minimalistic elements, reduced details. Focus: central focus, clear subject emphasis, no background distraction. Light & Shadow: no shadows, even lighting, flat appearance, consistent light, no highlights. Color Palette: white, shades of grey, color accents in Orange rgb(250 125 0), no gradients. Background: deep black, simple, non-distracting. Technical Details: flat design, no textures, no effects, high clarity, vector style, scalable, crisp edges, no gradients. Theme worlds: education. Emotional Tone: neutral, professional, clear, straightforward, focused."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 19:32:48
+file_name: "2024-11-30_19-32-48_Feuerwehr_neutral.jpg"
+image_size_kb: 352.56
+width: 2048
+height: 2048

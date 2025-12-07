@@ -1,0 +1,6 @@
+prompt: "Light painting photography: modern architectural structures with clear lines and large glass facades, showcasing innovative design. Environment: a cityscape featuring modern architecture harmoniously integrated with nature, people interacting with dynamic lightpainting effects, expressing natural and collaborative emotions. Style: soft natural light, visionary and inspiring mood, dynamic lightpainting with sweeping orange lines, primary color Orange rgb(255 102 0), secondary color light gray, low saturation, subtle gradients, natural textures, lightly grainy for an analog feel. Composition: harmonious composition, no distortion, eye-level perspective, straight horizon, blurred background to focus on main subjects. Details: gentle shadows for depth, middle complexity, smooth transitions, strong dynamic elements, subtle motion blur, energetic and reliable atmosphere, inspired and flexible emotional tone, natural materials, harmonious environment, Germany 2024 setting, visionary depiction of energy and movement, natural light sources, balanced and clear-defined elements."
+idea: ""
+topic: moderne_architektur
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

@@ -1,0 +1,30 @@
+prompt: "**Flat Design Graphic**
+- Subject: ancient smartphone, mystical symbols, floating in air
+- Environment: abandoned library, dusty shelves, dim light, shadows of ancient books
+
+### 1. Composition
+- Minimalist layout with effective use of negative space
+- Flat perspective, clear structure
+- Asymmetrical arrangement with geometric shapes
+
+### 2. Visual Style
+- Sharp, thin lines
+- Smooth surfaces (no textures or patterns)
+- Static and balanced design
+- Modern and professional aesthetic
+
+### 3. Color Palette
+- Only Orange (RGB 250, 125, 0), Gray, Black
+- Background: White
+- No gradients
+
+### 4. Details and Functionality
+- Emphasis on simplicity and clarity
+- Design optimized for business contexts
+- Focus on functionality over ornamentation
+"
+idea: "Smartphone"
+topic: neutral
+lora: 
+ratio: "1:1"
+model: flux-1.1-pro-ultra

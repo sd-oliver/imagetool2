@@ -1,0 +1,11 @@
+idea: "Beim Frisör"
+topic: "neutral"
+lora: "oliver"
+ratio: "1:1"
+prompt: "Illustration in flat design. Subject: OLIVER, male, 50 years old, bald head, glasses, no other people, at the barber. Environment: barber shop interior, minimalist decor, clean lines, modern styling tools, simple barber chair, uncluttered surfaces, monochrome color scheme. Composition: asymmetrical arrangement, minimalist style, no unnecessary details. Perspective: flat perspective, front view, no depth. Lines and Shapes: thin lines, sharp edges, precise geometric forms. Textures and Patterns: smooth surfaces, uniform textures, no patterns. Level of Detail: minimalistic elements, reduced details. Focus: central focus, clear subject emphasis, no background distraction. Light & Shadow: no shadows, even lighting, flat appearance, consistent light, no highlights. Color Palette: white, shades of grey, color accents in Orange rgb(250 125 0), no gradients. Background: deep black, simple, non-distracting. Technical Details: flat design, no textures, no effects, high clarity, vector style, scalable, crisp edges, no gradients. Theme worlds: education. Emotional Tone: neutral, professional, clear, straightforward, focused. Ensure the depiction of the subject OLIVER is very precise."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-30 19:40:12
+file_name: "2024-11-30_19-40-12_Beim_Fris_r_neutral_oliver.jpg"
+image_size_kb: 200.7
+width: 1440
+height: 1440

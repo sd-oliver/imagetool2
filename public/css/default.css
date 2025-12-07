@@ -1,0 +1,135 @@
+/* Grundsätzliche Layout- und Designeinstellung */
+/* Styling, Schriften etc. im CSS der Multisite */
+
+h1 {
+    --pico-font-size: 3rem;
+    --pico-line-height: 1.125;
+    --pico-font-weight: 700;
+    --pico-typography-spacing-vertical: 1rem;
+    --pico-typography-spacing-top: 3rem;
+}
+
+hgroup>* {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+/* Navigation fixieren und ganz nach vorne */
+
+nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 500;
+    padding: 10px 0;
+    );
+}
+
+.nav-button {
+    margin:0 10px 0 0;
+    padding: var(--pico-form-element-spacing-vertical) var(--pico-form-element-spacing-horizontal);
+}
+
+button {
+    margin:0 10px 0 0;
+    padding: var(--pico-form-element-spacing-vertical) var(--pico-form-element-spacing-horizontal);
+}
+
+#image {
+    display: block;
+    width: auto;
+    max-width: 90vw;
+    height: auto;
+    max-height: 60vh;
+    margin: 0 auto; /* Zentriert */
+    margin-bottom: 50px; /* Abstand zwischen Bild und Formular */
+}
+
+/* Stil für das unscharfe Bild */
+.blur {
+    filter: blur(5px);
+    transition: filter 0.3s ease;
+}
+
+/* Gallerie */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 2fr));
+    gap: 1em;
+}
+.gallery-item {
+    overflow: hidden;
+    position: relative;
+}
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
+
+/* Modal */
+
+.modal {
+    z-index: 1000;
+    padding: 0;
+}
+
+.modal-content {
+    height:auto;
+    max-height:95vh;
+    width:auto;
+    max-width:95vw;
+}
+
+.modal-image {
+    height:auto;
+    max-height:80vh;
+    width:auto;
+    max-width:85vw;
+}
+
+.modal a {
+    text-decoration: none;
+}
+
+
+@media only screen and (min-width: 600px) {
+
+    fieldset {
+        border: 10px solid var(--pico-primary-inverse);
+    }
+
+    #idea {
+        min-width: 300px;
+    }
+
+}
+
+@media only screen and (max-width: 600px) {
+
+    h1 {
+        --pico-font-size: 2.5rem;
+    }
+
+    .hide-on-mobile {
+        display: none;
+    }
+
+    #image {
+        max-width: 100vw;
+        max-height: 30vh;
+        margin-bottom: 20px; /* Abstand zwischen Bild und Formular */
+    }
+
+    input, select {
+        max-width: 50%;
+    }
+
+}

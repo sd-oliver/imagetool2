@@ -1,0 +1,6 @@
+prompt: "documentary photography: single, vibrant, colorful umbrella, casting shadow, on asphalt. Environment: empty parking lot, twilight, soft streetlights, reflective wet surface, subtle fog, atmospheric. Style: neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, asymmetrical composition, no distortion, realistic textures, subdued contrast, extremly desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
+idea: "Leerer Parkplatz"
+topic: banal
+lora: 
+ratio: "3:2"
+model: flux-1.1-pro-ultra

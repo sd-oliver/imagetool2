@@ -1,0 +1,11 @@
+idea: ""
+topic: "beratung"
+lora: "5800i AW"
+ratio: "3:2"
+prompt: "Illustration in flat design. Subject: 5800I_AW (heat pump, height 1.1 m, width 1.3 m, depth 0.5 m), mounted on a thin concrete base. Positioned on the outside wall of a house., Professional consultant (serious, professional, and friendly, 25-40 years old, wearing black pants and a short-sleeved black shirt with Bosch logo), engaged in an intense consultation with an individual or family, {SUBJECT}, positioned centrally, defined with sharp edges, minimal details. Environment: Spacious, high-quality, modern, and minimalistically furnished private room, digital devices, Germany in the year 2024, joyful and relaxed atmosphere, featuring a structured layout with a clean and professional setting. Composition: Minimalist layout with effective use of negative space, Flat perspective, clear structure, Max 3 geometric shapes, asymmetrically arranged. Visual Style: Sharp, thin lines, Smooth surfaces (no textures or patterns), Static and balanced design, Modern and professional aesthetic, designed for clarity and functionality. Color Palette: Dominant Blue (RGB 0, 123, 192), supporting Gray and Black, applied with strong contrast, No gradients. Background: White. Details and Functionality: Optimized for business presentations, focus on simplicity and clarity, designed for a professional audience, dynamic yet functional aesthetic."
+model: "flux-1.1-pro-ultra"
+timestamp: 2024-11-29 09:41:59
+file_name: "2024-11-29_09-41-59_beratung_5800i_AW.jpg"
+image_size_kb: 147.99
+width: 1440
+height: 960

@@ -1,0 +1,17 @@
+topics:
+  indoor:
+    display: "Indoor"
+    info: ""
+    images: "Große, hochwertig und minimalistisch eingerichtete Privaträume (Wohnzimmer, Küche, Bad) mit Einzelpersonen oder Familien in entspannter Atmosphäre. Deutschland im Jahr 2024. Positive Stimmung zum Wohlfühlen."
+  outdoor:
+    display: "Outdoor"
+    info: ""
+    images: "Außen-/Distanzansichten von modernen Einfamilienhäusern, gepflegter Garten, positive und geborgene Stimmung. Deutschland im Jahr 2024."
+  bedienung:
+    display: "Bedienung"
+    info: ""
+    images: "Privatpersonen bei der Bedienung des Gerätes. Deutschland im Jahr 2024. Zufriedene Stimmung. Betonung der Einfachheit der Bedienung."
+  beratung:
+    display: "Beratung"
+    info: ""
+    images: "Fachberater (seriös, professionell und sympatisch, 25-40 Jahre alt, schwarze Hose, schwarzes, kurzärmeliges Shirt mit Bosch-Logo), stehend, intensives Beratungsgespräch mit Einzelperson oder Familie. Umgebung: großen, hochwertig, modern und minimalistisch eingerichteter Privatraum. Digitale Devices. Deutschland im Jahr 2024. Freudige, locker Stimmung."

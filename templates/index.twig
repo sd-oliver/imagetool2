@@ -1,0 +1,98 @@
+{% include 'header.twig' with {'name': name} %}
+
+<main class="container-fluid" style="display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; height: 100vh;" x-data="{ blur: false, buttonText: 'Generieren', showModal: false }">
+
+    {% if imageName %}
+    <!-- Bilddarstellung -->
+    <a href="#" @click="showModal = true"><img src="/thumbnail?path=/results/{{ multisite }}/{{ imageName }}" id="image" :class="{ 'blur': blur }"></a>
+
+    <!-- Modal -->
+    <dialog class="modal" x-show="showModal" x-transition open>
+        <article class="modal-content">
+            <img src="/results/{{ multisite }}/{{ imageName }}" alt="Modal Image" class="modal-image">
+            <footer>
+            <a href="/results/{{ multisite }}/{{ imageName }}" download><button>Download</button></a>
+            <a href="#" @click="showModal = false"><button class="secondary outline">Schließen</button></a>
+            <a href="/?delete=/results/{{ multisite }}/{{ imageName }}" class="delete-link"><button class="outline secondary"><i class="fa-regular fa-trash-can"></i></button></a>
+            </footer>
+        </article>
+    </dialog>
+
+    {% else %}
+    <hgroup>
+        <h1>{{ headline }}</h1>
+      <p>{{ subline }}</p>
+    </hgroup>
+    {% endif %}
+
+    {% if imagePromptDisplay %}
+    <p><code style="max-width: 70vw;">{{ imagePromptDisplay }}</code></p>
+    {% endif %}
+
+    <!-- Formular -->
+    <form method="get" action="" @submit.prevent="blur = true; secondary = true; buttonText = 'In Arbeit ...'; $el.submit()">
+
+        <fieldset role="group">
+
+            <input type="text" name="idea" id="idea" placeholder="Stichwort" aria-label="Text" value="{{ idea }}">
+
+            {% if config_loras|length > 0 %}
+            <select name="lora" id="lora" aria-label="Bitte Person auswählen ...">
+                <option selected disabled value="">
+                    Person/Objekt
+                </option>
+                <option value="" {% if lora == "" %}selected{% endif %}>Neutral</option>
+                {% for key, l in config_loras %}
+                    <option value="{{ key }}" {% if key == lora %}selected{% endif %}>{{ l.display }}</option>
+                {% endfor %}
+            </select>
+            {% endif %}
+
+            {% if is_mobile %}
+        </fieldset>
+
+        <fieldset role="group">
+            {% endif %}
+
+            <select name="topic" aria-label="Bitte Thema auswählen ..." required>
+                <option selected disabled value="">
+                    Thema
+                </option>
+                {% for key, t in config_topics %}
+                <option value="{{ key }}" {% if key == topic %}selected{% endif %}>{{ t.display }}</option>
+                {% endfor %}
+            </select>
+
+            <select name="style" aria-label="Bitte Stil auswählen ..." required>
+                <option selected disabled value="">
+                    Stil
+                </option>
+                {% for key, s in config_styles %}
+                <option value="{{ key }}" {% if key == style %}selected{% endif %}>{{ s.display }}</option>
+                {% endfor %}
+            </select>
+
+            {% if is_mobile %}
+            </fieldset>
+
+            <fieldset role="group">
+            {% endif %}
+
+            <select name="ratio" aria-label="Bitte Seitenverhältnis auswählen ..." required>
+                <option selected disabled value="">
+                    Format
+                </option>
+                {% for r in config_ratios %}
+                    <option value="{{ r.key }}" {% if r.key == ratio %}selected{% endif %}><i class="fa-regular fa-sun"></i> {{ r.display }}</option>
+                {% endfor %}
+            </select>
+
+            <input type="hidden" name="do" value="generate">
+
+            <input :class="{ 'secondary': secondary }" type="submit" :value="buttonText" />
+
+        </fieldset>
+    </form>
+</main>
+
+{% include 'footer.twig' %}
