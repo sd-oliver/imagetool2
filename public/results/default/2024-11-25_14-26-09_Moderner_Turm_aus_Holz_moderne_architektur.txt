@@ -1,6 +1,0 @@
-prompt: "Illustration in flat design. Subject: Modern wooden tower, positioned centrally, defined with sharp edges, minimal details. Environment: City with modern architecture and harmonious integration into nature, featuring a structured layout with a clean and professional setting. Composition: Minimalist layout with effective use of negative space, Flat perspective, clear structure, Max 3 geometric shapes, asymmetrically arranged. Visual Style: Sharp, thin lines, Smooth surfaces (no textures or patterns), Static and balanced design, Modern and professional aesthetic, designed for clarity and functionality. Color Palette: Dominant Orange (RGB 250, 125, 0), supporting Gray and Black, applied with strong contrast, No gradients. Background: White. Details and Functionality: Optimized for business presentations, focus on simplicity and clarity, designed for a professional audience, dynamic yet functional aesthetic."
-idea: "Moderner Turm aus Holz"
-topic: moderne_architektur
-lora: 
-ratio: "2:3"
-model: flux-1.1-pro-ultra

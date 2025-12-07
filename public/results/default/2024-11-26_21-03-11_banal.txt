@@ -1,6 +1,0 @@
-prompt: "Black-and-white documentary photography. Subject: A deserted urban parking lot, high detail, structural focus, distance view. Environment: City outskirts, no foreground, functional, minimal distraction, grey sky, no sun. Composition: Horizon in lower quarter, straight lines, no distortion, shift lens perspective. Visual Style: Minimalistic, documentary, analytical, neutral lighting, soft shadows, high detail on materials. Color Palette: Black, White, low contrast, no RGB for black and white. Background: Industrial buildings in the distance, functional, unobtrusive. Details and Functionality: Emphasis on asphalt texture, parking lines, metal signage, static composition, objective documentation, passive and straightforward, no people."
-idea: ""
-topic: banal
-lora: 
-ratio: "16:9"
-model: flux-1.1-pro-ultra

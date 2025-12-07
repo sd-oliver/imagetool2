@@ -1,6 +1,0 @@
-prompt: "documentary photography: modern wooden tower. Environment: a cityscape featuring modern architecture with clear lines, large glass surfaces, and innovative designs, harmoniously integrated into a natural setting. Style: from distance, neutral, no sun, no clouds, soft natural light, maximum depth of field, extremely high depth of field, sharp focus on all details, horizon in the lower sixth, symmetrical composition, no distortion, realistic textures, subdued contrast, desaturated colors, fine surface textures, realistic materials, calm and objective atmosphere, no logos or distinctive features, static and passive composition, precise geometry."
-idea: "Moderner Turm aus Holz"
-topic: moderne_architektur
-lora: 
-ratio: "2:3"
-model: flux-1.1-pro-ultra

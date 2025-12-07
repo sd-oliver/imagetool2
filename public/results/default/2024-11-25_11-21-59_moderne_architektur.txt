@@ -1,6 +1,0 @@
-prompt: "Business night photography: a modern skyscraper with large glass surfaces and innovative design. Environment: nighttime setting with soft ambient lighting. Urban skyline with seamless integration into surrounding nature, reflecting a balance between urban development and green spaces. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, color accents in Orange (RGB 250, 125, 0), smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
-idea: ""
-topic: moderne_architektur
-lora: 
-ratio: "1:1"
-model: flux-1.1-pro-ultra

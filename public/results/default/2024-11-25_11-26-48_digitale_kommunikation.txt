@@ -1,6 +1,0 @@
-prompt: "business photography. Subject: A diverse group of professionals engaging in a video conference on laptops and tablets. Environment: A modern, open office space with sleek, minimalistic furniture and large windows overlooking a cityscape. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, golden sunlight as the light source, high-key lighting, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style. Low saturation with color accents: Orange (RGB 250, 125, 0) and Turquoise rgb(0 115 103). Smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language, gentle light interplay, inviting atmosphere."
-idea: ""
-topic: digitale_kommunikation
-lora: 
-ratio: "1:1"
-model: flux-1.1-pro-ultra

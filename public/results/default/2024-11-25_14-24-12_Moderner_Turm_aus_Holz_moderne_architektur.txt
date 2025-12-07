@@ -1,6 +1,0 @@
-prompt: "Business night photography: Modern wooden tower. Environment: nighttime setting with soft ambient lighting. The scene includes a cityscape featuring modern buildings with clear lines and large glass surfaces, harmoniously integrated into the natural surroundings. Diffuse objects in the foreground. Style: asymmetrical composition with subject focus, shot at eye level, soft shadows, lens flare for gentle lighting effects, medium detail level, soft subtle textures, professional and confident visual style, low saturation, color accents in Orange (RGB 250, 125, 0) and Turquoise rgb(0 115 103), smooth color transitions, calm and balanced composition, understated confidence and professionalism, clear and direct visual language."
-idea: "Moderner Turm aus Holz"
-topic: moderne_architektur
-lora: 
-ratio: "2:3"
-model: flux-1.1-pro-ultra

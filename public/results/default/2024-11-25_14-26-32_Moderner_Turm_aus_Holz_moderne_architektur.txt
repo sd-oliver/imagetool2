@@ -1,6 +1,0 @@
-prompt: "Minimalist isometric vector graphic. Subject: Modern wooden tower with clear lines and large glass surfaces, showcasing innovative architectural design. Environment: Urban landscape with modern architecture harmoniously integrated with nature, featuring energy-efficient and environmentally friendly structures. Composition: Symmetrical, Clear guidance by arrows, Effective use of negative space, Ordered element arrangement, Isometric build. Visual Style: Minimalist, Simplified, Icon-like, High contrast, Functional aesthetics. Color Palette: Dominant Orange (RGB 250 125 0), Low saturation colors, Harmonious balance, Clear color separations, No gradients. Background: Very light blue-gray. Details and Functionality: Thick clear lines, Geometric angular shapes, Smooth uniform surfaces, No patterns, No transparency effects."
-idea: "Moderner Turm aus Holz"
-topic: moderne_architektur
-lora: 
-ratio: "2:3"
-model: flux-1.1-pro-ultra
